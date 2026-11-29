@@ -65,7 +65,12 @@
     fetch('https://api.web3forms.com/submit', { method: 'POST', body: d })
       .then(function(r){ return r.json(); })
       .then(function(j){
-        if (j.success) { form.reset(); st.textContent = 'Thanks — we got your message and will reply by email.'; }
+        if (j.success) {
+          form.reset();
+          st.textContent = 'Thanks — we got your message and will reply by email.';
+          // Closes itself after 3 seconds so it isn't left open (FI-1268).
+          setTimeout(function(){ if (!ov.hidden) close(); }, 3000);
+        }
         else { st.textContent = 'Sorry, that didn’t send. Please try again in a minute.'; }
       })
       .catch(function(){ st.textContent = 'Sorry, that didn’t send. Check your connection and try again.'; })
