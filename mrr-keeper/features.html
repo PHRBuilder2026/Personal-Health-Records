@@ -52,6 +52,8 @@
     .fx-video{flex:none;background:#2E8B57;color:#fff;font-weight:700;border-radius:6px;padding:2px 10px;margin-right:10px;white-space:nowrap;text-decoration:none}
     .fx-video:hover{background:#1F6B42;color:#fff}
     .fx-video-head{margin-left:12px;font-size:1rem}
+    .fx-cam{width:1.15em;height:1.15em;vertical-align:-0.2em;margin-right:6px}
+    .fx-legend .fx-vchip{background:#2E8B57;color:#fff}
     .fx-see:focus-visible,.fx-x:focus-visible,.fx-nv:focus-visible{outline:3px solid #2E8B57;outline-offset:2px}
     .fx-ov{position:fixed;inset:0;background:rgba(15,35,24,.55);display:flex;align-items:center;justify-content:center;z-index:50;padding:16px}
     .fx-ov[hidden]{display:none}
@@ -103,11 +105,11 @@
     <a class="mrr-buy" href="https://apps.apple.com/app/id6781682822">On the App Store</a>
   </section>
   <div class="fx-wrap">
-    <div class="fx-legend"><div>Open a group, then click <span>See it</span> to see that screen with a picture and the details.</div>
+    <div class="fx-legend"><div>Open a group, then click <span>See it</span> to see that screen with a picture and the details. The green <span class="fx-vchip"><svg class="fx-cam" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3 6h11a2 2 0 0 1 2 2v2l5-3v10l-5-3v2a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2z"/></svg>video</span> buttons play a how-to video; each one is named for its video.</div>
       <div class="fx-all"><button type="button" id="fx-oa">Open all</button><button type="button" id="fx-ca">Close all</button></div></div>
     <div class="fx-outline">
       <details class="fx-group">
-        <summary>Operating Sessions <span class="fx-n">(7)</span><a class="fx-video fx-video-head" href="videos/operating-session.html" aria-label="Watch the Operating Session video">&#9654; Operating Session</a><a class="fx-video fx-video-head" href="videos/jobs.html" aria-label="Watch the Jobs video">&#9654; Jobs</a></summary>
+        <summary>Operating Sessions <span class="fx-n">(7)</span><a class="fx-video fx-video-head" href="videos/operating-session.html" aria-label="Watch the Operating Session video"><svg class="fx-cam" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3 6h11a2 2 0 0 1 2 2v2l5-3v10l-5-3v2a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2z"/></svg>Operating Session</a><a class="fx-video fx-video-head" href="videos/jobs.html" aria-label="Watch the Jobs video"><svg class="fx-cam" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3 6h11a2 2 0 0 1 2 2v2l5-3v10l-5-3v2a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2z"/></svg>Jobs</a></summary>
         <ul class="fx-list">
           <li class="fx-item"><span class="fx-t"><strong>Jobs list</strong> — Every switching, touring and delivery job in one filtered, sortable list.</span><button class="fx-see" type="button" data-slide="0" aria-label="See Jobs list">See it</button></li>
           <li class="fx-item"><span class="fx-t"><strong>Job builder</strong> — Steps, start and end tracks, the locomotive, and WiFi or throttle control.</span><button class="fx-see" type="button" data-slide="1" aria-label="See Job builder">See it</button></li>
@@ -119,22 +121,22 @@
         </ul>
       </details>
       <details class="fx-group">
-        <summary>Yard Office <span class="fx-n">(10)</span><a class="fx-video fx-video-head" href="videos/yard-office-overview.html" aria-label="Watch the Yard Office overview video">&#9654; Overview video</a></summary>
+        <summary>Yard Office <span class="fx-n">(10)</span><a class="fx-video fx-video-head" href="videos/yard-office-overview.html" aria-label="Watch the Yard Office: Overview video"><svg class="fx-cam" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3 6h11a2 2 0 0 1 2 2v2l5-3v10l-5-3v2a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2z"/></svg>Yard Office: Overview</a></summary>
         <ul class="fx-list">
-          <li class="fx-item"><span class="fx-t"><strong>Car Location</strong> — See which cars sit at every location, loaded or empty.</span><a class="fx-video" href="videos/yard-office-car-location.html" aria-label="Watch the Car Location video">&#9654; Video</a><button class="fx-see" type="button" data-slide="64" aria-label="See Car Location">See it</button></li>
+          <li class="fx-item"><span class="fx-t"><strong>Car Location</strong> — See which cars sit at every location, loaded or empty.</span><a class="fx-video" href="videos/yard-office-car-location.html" aria-label="Watch the Yard Office: Car Location video"><svg class="fx-cam" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3 6h11a2 2 0 0 1 2 2v2l5-3v10l-5-3v2a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2z"/></svg>Yard Office: Car Location</a><button class="fx-see" type="button" data-slide="64" aria-label="See Car Location">See it</button></li>
           <li class="fx-item"><span class="fx-t"><strong>Where&#x27;s that car?</strong> — Find any car by number, road or description in seconds.</span><button class="fx-see" type="button" data-slide="66" aria-label="See Where&#x27;s that car?">See it</button></li>
           <li class="fx-item"><span class="fx-t"><strong>Car Locations report</strong> — Print every car&#x27;s spot, grouped by track.</span><button class="fx-see" type="button" data-slide="67" aria-label="See Car Locations report">See it</button></li>
-          <li class="fx-item"><span class="fx-t"><strong>Routes</strong> — Set up a train run once: its start, its stops in order, its end and its locos.</span><a class="fx-video" href="videos/yard-office-routes.html" aria-label="Watch the Routes video">&#9654; Video</a><button class="fx-see" type="button" data-slide="69" aria-label="See Routes">See it</button></li>
+          <li class="fx-item"><span class="fx-t"><strong>Routes</strong> — Set up a train run once: its start, its stops in order, its end and its locos.</span><a class="fx-video" href="videos/yard-office-routes.html" aria-label="Watch the Yard Office: Routes video"><svg class="fx-cam" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3 6h11a2 2 0 0 1 2 2v2l5-3v10l-5-3v2a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2z"/></svg>Yard Office: Routes</a><button class="fx-see" type="button" data-slide="69" aria-label="See Routes">See it</button></li>
           <li class="fx-item"><span class="fx-t"><strong>Your own route order</strong> — Group routes by type and drag them into the order you like.</span><button class="fx-see" type="button" data-slide="68" aria-label="See Your own route order">See it</button></li>
-          <li class="fx-item"><span class="fx-t"><strong>Industry orders</strong> — Each industry asks for the cars it needs set out and picked up.</span><a class="fx-video" href="videos/yard-office-orders.html" aria-label="Watch the Industry orders video">&#9654; Video</a><button class="fx-see" type="button" data-slide="73" aria-label="See Industry orders">See it</button></li>
+          <li class="fx-item"><span class="fx-t"><strong>Industry orders</strong> — Each industry asks for the cars it needs set out and picked up.</span><a class="fx-video" href="videos/yard-office-orders.html" aria-label="Watch the Yard Office: Orders video"><svg class="fx-cam" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3 6h11a2 2 0 0 1 2 2v2l5-3v10l-5-3v2a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2z"/></svg>Yard Office: Orders</a><button class="fx-see" type="button" data-slide="73" aria-label="See Industry orders">See it</button></li>
           <li class="fx-item"><span class="fx-t"><strong>Orders from Traffic</strong> — Fill an order from the industry&#x27;s Traffic in one step.</span><button class="fx-see" type="button" data-slide="74" aria-label="See Orders from Traffic">See it</button></li>
-          <li class="fx-item"><span class="fx-t"><strong>Build Train</strong> — Pick a route, attach its orders or a Quick Switch List, and print the switch list.</span><a class="fx-video" href="videos/yard-office-build-train.html" aria-label="Watch the Build Train video">&#9654; Video</a><button class="fx-see" type="button" data-slide="76" aria-label="See Build Train">See it</button></li>
-          <li class="fx-item"><span class="fx-t"><strong>Dispatch</strong> — Mark each line Done or Not Done, record swaps, and Complete updates where every car sits.</span><a class="fx-video" href="videos/yard-office-dispatch.html" aria-label="Watch the Dispatch video">&#9654; Video</a><button class="fx-see" type="button" data-slide="78" aria-label="See Dispatch">See it</button></li>
-          <li class="fx-item"><span class="fx-t"><strong>Quick Switch List</strong> — A short list of cars to move, from where each sits to where it goes, run as a train.</span><a class="fx-video" href="videos/yard-office-quick-switch-list.html" aria-label="Watch the Quick Switch List video">&#9654; Video</a><button class="fx-see" type="button" data-slide="71" aria-label="See Quick Switch List">See it</button></li>
+          <li class="fx-item"><span class="fx-t"><strong>Build Train</strong> — Pick a route, attach its orders or a Quick Switch List, and print the switch list.</span><a class="fx-video" href="videos/yard-office-build-train.html" aria-label="Watch the Yard Office: Build Train video"><svg class="fx-cam" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3 6h11a2 2 0 0 1 2 2v2l5-3v10l-5-3v2a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2z"/></svg>Yard Office: Build Train</a><button class="fx-see" type="button" data-slide="76" aria-label="See Build Train">See it</button></li>
+          <li class="fx-item"><span class="fx-t"><strong>Dispatch</strong> — Mark each line Done or Not Done, record swaps, and Complete updates where every car sits.</span><a class="fx-video" href="videos/yard-office-dispatch.html" aria-label="Watch the Yard Office: Dispatch video"><svg class="fx-cam" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3 6h11a2 2 0 0 1 2 2v2l5-3v10l-5-3v2a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2z"/></svg>Yard Office: Dispatch</a><button class="fx-see" type="button" data-slide="78" aria-label="See Dispatch">See it</button></li>
+          <li class="fx-item"><span class="fx-t"><strong>Quick Switch List</strong> — A short list of cars to move, from where each sits to where it goes, run as a train.</span><a class="fx-video" href="videos/yard-office-quick-switch-list.html" aria-label="Watch the Yard Office: Quick Switch List video"><svg class="fx-cam" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3 6h11a2 2 0 0 1 2 2v2l5-3v10l-5-3v2a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2z"/></svg>Yard Office: Quick Switch List</a><button class="fx-see" type="button" data-slide="71" aria-label="See Quick Switch List">See it</button></li>
         </ul>
       </details>
       <details class="fx-group">
-        <summary>Locomotives <span class="fx-n">(5)</span><a class="fx-video fx-video-head" href="videos/locomotives.html" aria-label="Watch the Locomotives video">&#9654; Video</a></summary>
+        <summary>Locomotives <span class="fx-n">(5)</span><a class="fx-video fx-video-head" href="videos/locomotives.html" aria-label="Watch the Locomotives video"><svg class="fx-cam" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3 6h11a2 2 0 0 1 2 2v2l5-3v10l-5-3v2a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2z"/></svg>Locomotives</a></summary>
         <ul class="fx-list">
           <li class="fx-item"><span class="fx-t"><strong>Roster with photos</strong> — Road number, railroad, model and DCC details at a glance.</span><button class="fx-see" type="button" data-slide="2" aria-label="See Roster with photos">See it</button></li>
           <li class="fx-item"><span class="fx-t"><strong>Decoder details</strong> — Decoder, address, sound card, stay-alive and install notes.</span><button class="fx-see" type="button" data-slide="3" aria-label="See Decoder details">See it</button></li>
@@ -144,7 +146,7 @@
         </ul>
       </details>
       <details class="fx-group">
-        <summary>Rolling Stock <span class="fx-n">(5)</span><a class="fx-video fx-video-head" href="videos/rolling-stock.html" aria-label="Watch the Rolling Stock video">&#9654; Video</a><a class="fx-video fx-video-head" href="videos/custom-views.html" aria-label="Watch the Custom Views video">&#9654; Custom Views</a></summary>
+        <summary>Rolling Stock <span class="fx-n">(5)</span><a class="fx-video fx-video-head" href="videos/rolling-stock.html" aria-label="Watch the Rolling Stock video"><svg class="fx-cam" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3 6h11a2 2 0 0 1 2 2v2l5-3v10l-5-3v2a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2z"/></svg>Rolling Stock</a><a class="fx-video fx-video-head" href="videos/custom-views.html" aria-label="Watch the Custom Views video"><svg class="fx-cam" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3 6h11a2 2 0 0 1 2 2v2l5-3v10l-5-3v2a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2z"/></svg>Custom Views</a></summary>
         <ul class="fx-list">
           <li class="fx-item"><span class="fx-t"><strong>Car roster</strong> — Every freight and passenger car with photo, marks and type.</span><button class="fx-see" type="button" data-slide="4" aria-label="See Car roster">See it</button></li>
           <li class="fx-item"><span class="fx-t"><strong>Full car record</strong> — Specs, couplers, NMRA weight, value and where you bought it.</span><button class="fx-see" type="button" data-slide="5" aria-label="See Full car record">See it</button></li>
@@ -154,7 +156,7 @@
         </ul>
       </details>
       <details class="fx-group">
-        <summary>Car Cards &amp; Waybills <span class="fx-n">(6)</span><a class="fx-video fx-video-head" href="videos/car-cards.html" aria-label="Watch the Car Cards video">&#9654; Car Cards</a><a class="fx-video fx-video-head" href="videos/waybills.html" aria-label="Watch the Waybills video">&#9654; Waybills</a></summary>
+        <summary>Car Cards &amp; Waybills <span class="fx-n">(6)</span><a class="fx-video fx-video-head" href="videos/car-cards.html" aria-label="Watch the Car Cards video"><svg class="fx-cam" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3 6h11a2 2 0 0 1 2 2v2l5-3v10l-5-3v2a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2z"/></svg>Car Cards</a><a class="fx-video fx-video-head" href="videos/waybills.html" aria-label="Watch the Waybills video"><svg class="fx-cam" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3 6h11a2 2 0 0 1 2 2v2l5-3v10l-5-3v2a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2z"/></svg>Waybills</a></summary>
         <ul class="fx-list">
           <li class="fx-item"><span class="fx-t"><strong>Car card designer</strong> — Four card sizes, your choice of fields, color bands by car type.</span><button class="fx-see" type="button" data-slide="57" aria-label="See Car card designer">See it</button></li>
           <li class="fx-item"><span class="fx-t"><strong>Card List</strong> — Queue cars, set copies, and see what&#x27;s already been printed.</span><button class="fx-see" type="button" data-slide="6" aria-label="See Card List">See it</button></li>
@@ -173,7 +175,7 @@
         </ul>
       </details>
       <details class="fx-group">
-        <summary>Locations &amp; Traffic <span class="fx-n">(5)</span><a class="fx-video fx-video-head" href="videos/locations.html" aria-label="Watch the Locations video">&#9654; Video</a></summary>
+        <summary>Locations &amp; Traffic <span class="fx-n">(5)</span><a class="fx-video fx-video-head" href="videos/locations.html" aria-label="Watch the Locations video"><svg class="fx-cam" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3 6h11a2 2 0 0 1 2 2v2l5-3v10l-5-3v2a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2z"/></svg>Locations</a></summary>
         <ul class="fx-list">
           <li class="fx-item"><span class="fx-t"><strong>Locations list</strong> — Towns, yards and industries with track counts and siding totals.</span><button class="fx-see" type="button" data-slide="8" aria-label="See Locations list">See it</button></li>
           <li class="fx-item"><span class="fx-t"><strong>Location detail</strong> — Tracks, buildings, devices, vehicles and figures for each place.</span><button class="fx-see" type="button" data-slide="9" aria-label="See Location detail">See it</button></li>
@@ -183,7 +185,7 @@
         </ul>
       </details>
       <details class="fx-group">
-        <summary>Inventory <span class="fx-n">(4)</span><a class="fx-video fx-video-head" href="videos/inventory.html" aria-label="Watch the Inventory video">&#9654; Video</a></summary>
+        <summary>Inventory <span class="fx-n">(4)</span><a class="fx-video fx-video-head" href="videos/inventory.html" aria-label="Watch the Inventory video"><svg class="fx-cam" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3 6h11a2 2 0 0 1 2 2v2l5-3v10l-5-3v2a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2z"/></svg>Inventory</a></summary>
         <ul class="fx-list">
           <li class="fx-item"><span class="fx-t"><strong>Collection list</strong> — Structures, details and parts, three category levels deep.</span><button class="fx-see" type="button" data-slide="11" aria-label="See Collection list">See it</button></li>
           <li class="fx-item"><span class="fx-t"><strong>Item detail</strong> — Purchase history, value, photo, for-sale price and storage spot.</span><button class="fx-see" type="button" data-slide="12" aria-label="See Item detail">See it</button></li>
@@ -192,7 +194,7 @@
         </ul>
       </details>
       <details class="fx-group">
-        <summary>Reference &amp; To-Dos <span class="fx-n">(5)</span><a class="fx-video fx-video-head" href="videos/blogs-todos-reference.html" aria-label="Watch the Blogs, ToDos, and Reference video">&#9654; Video</a></summary>
+        <summary>Reference &amp; To-Dos <span class="fx-n">(5)</span><a class="fx-video fx-video-head" href="videos/blogs-todos-reference.html" aria-label="Watch the Blogs, ToDos, and Reference video"><svg class="fx-cam" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3 6h11a2 2 0 0 1 2 2v2l5-3v10l-5-3v2a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2z"/></svg>Blogs, ToDos, and Reference</a></summary>
         <ul class="fx-list">
           <li class="fx-item"><span class="fx-t"><strong>Reference library</strong> — Manuals, decoder guides and wiring diagrams in one list.</span><button class="fx-see" type="button" data-slide="14" aria-label="See Reference library">See it</button></li>
           <li class="fx-item"><span class="fx-t"><strong>Saved links and PDFs</strong> — Up to five links and an attached PDF for each piece of gear.</span><button class="fx-see" type="button" data-slide="15" aria-label="See Saved links and PDFs">See it</button></li>
@@ -202,7 +204,7 @@
         </ul>
       </details>
       <details class="fx-group">
-        <summary>Your Railroad &amp; Data <span class="fx-n">(5)</span><a class="fx-video fx-video-head" href="videos/backup-restore.html" aria-label="Watch the Backup and Restore video">&#9654; Backup and Restore</a></summary>
+        <summary>Your Railroad &amp; Data <span class="fx-n">(5)</span><a class="fx-video fx-video-head" href="videos/backup-restore.html" aria-label="Watch the Backup and Restore video"><svg class="fx-cam" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3 6h11a2 2 0 0 1 2 2v2l5-3v10l-5-3v2a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2z"/></svg>Backup and Restore</a></summary>
         <ul class="fx-list">
           <li class="fx-item"><span class="fx-t"><strong>More than one layout</strong> — Home road and club layout, kept separate and one tap apart.</span><button class="fx-see" type="button" data-slide="19" aria-label="See More than one layout">See it</button></li>
           <li class="fx-item"><span class="fx-t"><strong>Backup and restore</strong> — A full dated backup you hold, with Undo Last Restore.</span><button class="fx-see" type="button" data-slide="22" aria-label="See Backup and restore">See it</button></li>
@@ -212,7 +214,7 @@
         </ul>
       </details>
       <details class="fx-group">
-        <summary>Help &amp; Support <span class="fx-n">(3)</span><a class="fx-video fx-video-head" href="videos/introduction-to-the-screen.html" aria-label="Watch the Introduction to the Screen video">&#9654; Introduction to the Screen</a></summary>
+        <summary>Help &amp; Support <span class="fx-n">(3)</span><a class="fx-video fx-video-head" href="videos/introduction-to-the-screen.html" aria-label="Watch the Introduction to the Screen video"><svg class="fx-cam" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3 6h11a2 2 0 0 1 2 2v2l5-3v10l-5-3v2a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2z"/></svg>Introduction to the Screen</a></summary>
         <ul class="fx-list">
           <li class="fx-item"><span class="fx-t"><strong>Extensive help</strong> — A ? help page on every screen, plus a searchable Help index.</span><button class="fx-see" type="button" data-slide="81" aria-label="See Extensive help">See it</button></li>
           <li class="fx-item"><span class="fx-t"><strong>Email support</strong> — Send a request from any screen, with screenshots and a support number.</span><button class="fx-see" type="button" data-slide="20" aria-label="See Email support">See it</button></li>
