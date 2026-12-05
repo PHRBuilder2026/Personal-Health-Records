@@ -14,9 +14,9 @@
     gtag('js', new Date());
     // Fred's own browsers don't count (FI-1253) — set on mrr-keeper/this-is-me.html.
     try { if (localStorage.getItem('fweNoStats') === '1') window['ga-disable-G-18QZHJX2EM'] = true; } catch (e) {}
-    gtag('config', 'G-18QZHJX2EM');
-    // Anonymous visitor ID (Builder Web Stats: Screen Hits by Visitor, 2026-11-30).
+    // Anonymous visitor ID (Builder Web Stats: Visitor Trails, 2026-12-04).
     // A random number kept in this browser only — no name, email or account.
+    // Railroad site only: rides along on every page open and screen click.
     window.fweVisitorId = function () {
       try {
         var v = localStorage.getItem('fweVid');
@@ -28,6 +28,11 @@
         return v;
       } catch (e) { return ''; }
     };
+    var fweCfg = {};
+    if (location.pathname.indexOf('/mrr-keeper') === 0) {
+      try { var fweV = window.fweVisitorId(); if (fweV) { fweCfg.visitor_id = fweV; gtag('set', { visitor_id: fweV }); } } catch (e) {}
+    }
+    gtag('config', 'G-18QZHJX2EM', fweCfg);
     // App Store button taps -> 'app_store_click' (Builder Web Stats, 2026-10-31).
     document.addEventListener('click', function (e) {
       var a = e.target.closest && e.target.closest('a[href*="apps.apple.com"]');
