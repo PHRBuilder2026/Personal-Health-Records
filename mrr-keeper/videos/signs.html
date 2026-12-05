@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Signs — Model Railroad Record Keeper</title>
+  <meta name="description" content="How to make layout signs from your locations: pick a ready-made design such as station signs, track tags or fascia cards, change its look with a live preview, and print on paper, card stock or peel-off labels.">
+  <meta property="og:title" content="Signs">
+  <meta property="og:description" content="How to make layout signs from your locations: pick a ready-made design such as station signs, track tags or fascia cards, change its look with a live preview, and print on paper, card stock or peel-off labels.">
+  <link rel="stylesheet" href="../../style.css">
+<!-- Google Analytics 4 (FI-583) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-18QZHJX2EM"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  // Fred's own browsers don't count (FI-1253) — set on mrr-keeper/this-is-me.html.
+  try { if (localStorage.getItem('fweNoStats') === '1') window['ga-disable-G-18QZHJX2EM'] = true; } catch (e) {}
+  // Anonymous visitor ID (Builder Web Stats: Visitor Trails, 2026-12-04).
+  // A random number kept in this browser only — no name, email or account.
+  // Railroad site only: rides along on every page open and screen click.
+  window.fweVisitorId = function () {
+    try {
+      var v = localStorage.getItem('fweVid');
+      if (!v) {
+        v = (window.crypto && crypto.randomUUID) ? crypto.randomUUID().replace(/-/g, '').slice(0, 16)
+          : (Date.now().toString(16) + Math.random().toString(16).slice(2)).slice(0, 16);
+        localStorage.setItem('fweVid', v);
+      }
+      return v;
+    } catch (e) { return ''; }
+  };
+  var fweCfg = {};
+  if (location.pathname.indexOf('/mrr-keeper') === 0) {
+    try { var fweV = window.fweVisitorId(); if (fweV) { fweCfg.visitor_id = fweV; gtag('set', { visitor_id: fweV }); } } catch (e) {}
+  }
+  gtag('config', 'G-18QZHJX2EM', fweCfg);
+  // App Store button taps -> 'app_store_click' (Builder Web Stats, 2026-10-31).
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href*="apps.apple.com"]');
+    if (!a || typeof gtag !== 'function') return;
+    try { gtag('event', 'app_store_click', { link_url: a.href, link_domain: 'apps.apple.com', transport_type: 'beacon' }); } catch (err) {}
+  }, true);
+</script>
+  <link rel="stylesheet" href="../mrr.css">
+</head>
+<body>
+
+<nav class="site-nav">
+  <div class="nav-inner">
+    <a href="../index.html" class="nav-logo">
+      <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <rect width="32" height="32" rx="8" fill="#2E8B57"/>
+        <text x="16" y="21" font-size="11" font-weight="700" fill="white" text-anchor="middle" font-family="-apple-system, Helvetica, Arial, sans-serif">MRR</text>
+      </svg>
+      Model Railroad Record Keeper
+    </a>
+    <button class="nav-toggle" onclick="document.querySelector('.nav-links').classList.toggle('open')">&#9776;</button>
+    <ul class="nav-links">
+      <li><a href="../index.html">Home</a></li>
+      <li><a href="../features.html">Features</a></li>
+      <li><a href="../jmri.html">JMRI</a></li>
+      <li><a href="index.html" class="active">Videos</a></li>
+      <li><a href="../blog/index.html">Blog</a></li>
+      <li><a href="../support.html">Support</a></li>
+      <li><a href="../privacy.html">Privacy</a></li>
+      <li><a href="../support.html#contact" data-mrr-contact>Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- Page banner (site standard — mrr.css) -->
+  <section class="mrr-banner">
+    <h1>Signs</h1>
+    <p>How-to video</p>
+    <a class="mrr-buy" href="https://apps.apple.com/app/id6781682822">On the App Store</a>
+  </section>
+
+<main class="video-page">
+  <p class="video-back"><a href="index.html">&larr; All how-to videos</a></p>
+  <p class="video-blurb">How to make layout signs from your locations: pick a ready-made design such as station signs, track tags or fascia cards, change its look with a live preview, and print on paper, card stock or peel-off labels.</p>
+  <div class="video-frame">
+    <iframe src="https://www.youtube-nocookie.com/embed/NsFy-5pg2D4?rel=0&amp;modestbranding=1"
+            title="Signs" loading="lazy"
+            allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+            allowfullscreen></iframe>
+  </div>
+  <p class="video-screens">In the app: <strong>Settings &rarr; Your Railroad &rarr; Signs</strong>, plus Sign Formats, Edit Sign Format and Print Signs. Tap the <strong>?</strong> on any of those screens for the written help.</p>
+</main>
+
+<footer class="site-footer">
+    <div class="footer-bottom">
+      &copy; 2026 Evans &amp; Associates PHR, LLC. All rights reserved.
+    </div>
+    <script src="../mrr-contact.js?v=20261127" defer></script>
+  </footer>
+
+</body>
+</html>
