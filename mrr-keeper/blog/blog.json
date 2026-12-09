@@ -1,6 +1,21 @@
 {
-  "generated_at" : "2026-12-07T20:59:26Z",
+  "generated_at" : "2026-12-09T18:21:14Z",
   "posts" : [
+    {
+      "app" : "Track Runner",
+      "body" : "## Stay current without thinking about it\n\nNew versions come out often, and each one fixes problems and adds features you asked for. If automatic updates are off, you could be several versions behind without knowing it.\n\n### Check your version\n\nLook at the bottom of the sidebar. **Version ID** shows the version you're running, for example 3.5 (34). If you don't see the sidebar, tap the sidebar button at the top left to show it. Compare your version with the list below.\n\n### Turn on automatic updates\n\n- **iPad:** Settings → App Store → turn on **App Updates**.\n- **Mac:** open the App Store app, choose App Store → Settings, and turn on **Automatic Updates**.\n\nTo update right now, open the App Store, search for Model Railroad Record Keeper and tap **Update** if it shows.\n\n### Can't update?\n\nVersion 2.0 and later need **iPadOS 18**. If your iPad is on an older system, update iPadOS first (Settings → General → Software Update), then the app.\n\n### Recent versions\n\n- **3.5** — Dec 7, 2026\n- **3.4** — Dec 4, 2026\n- **3.3** — Nov 27, 2026\n- **3.1** — Nov 23, 2026\n- **3.0** — Nov 20, 2026\n- **2.9** — Nov 17, 2026\n- **2.8** — Nov 13, 2026\n- **2.7** — Nov 7, 2026\n- **2.6** — Oct 30, 2026\n\nAfter each update, **What's New** pops up once to show what changed. You can read it again any time under Settings → Other → What's New.\n\n\n",
+      "body_plain" : "Stay current without thinking about it\n\nNew versions come out often, and each one fixes problems and adds features you asked for. If automatic updates are off, you could be several versions behind without knowing it.\n\n### Check your version\n\nLook at the bottom of the sidebar. Version ID shows the version you're running, for example 3.5 (34). If you don't see the sidebar, tap the sidebar button at the top left to show it. Compare your version with the list below.\n\n### Turn on automatic updates\n\n- iPad: Settings → App Store → turn on App Updates.\n- Mac: open the App Store app, choose App Store → Settings, and turn on Automatic Updates.\n\nTo update right now, open the App Store, search for Model Railroad Record Keeper and tap Update if it shows.\n\n### Can't update?\n\nVersion 2.0 and later need iPadOS 18. If your iPad is on an older system, update iPadOS first (Settings → General → Software Update), then the app.\n\n### Recent versions\n\n- 3.5 — Dec 7, 2026\n- 3.4 — Dec 4, 2026\n- 3.3 — Nov 27, 2026\n- 3.1 — Nov 23, 2026\n- 3.0 — Nov 20, 2026\n- 2.9 — Nov 17, 2026\n- 2.8 — Nov 13, 2026\n- 2.7 — Nov 7, 2026\n- 2.6 — Oct 30, 2026\n\nAfter each update, What's New pops up once to show what changed. You can read it again any time under Settings → Other → What's New.",
+      "date_published" : "2026-12-09",
+      "excerpt" : "New versions come out often, and each one fixes problems and adds features you asked for. If automatic updates are off, you could be several versions behind without knowing it.",
+      "id" : 30,
+      "important" : false,
+      "published_at" : "2026-12-09T18:21:13Z",
+      "slug" : "keep-model-railroad-record-keeper-up-to-date",
+      "title" : "Keep Model Railroad Record Keeper Up to Date",
+      "updated_at" : "2026-12-09T18:21:13Z",
+      "url" : "https://evansassoc-phr.com/mrr-keeper/blog/keep-model-railroad-record-keeper-up-to-date.html",
+      "uuid" : "18A0A0EF-8C98-45C0-B39F-CAA60F472A0C"
+    },
     {
       "app" : "Track Runner",
       "body" : "## Signs can point the way now\n\nSigns arrived in version 2.8, and it's picked up a new kind of sign and a handful of printing options since. Here's what's new in Settings → Your Railroad → Signs.\n\n### Directional signs\n\nA **Directional Sign** shows North, South, East and West with arrows. It isn't tied to a location. Pick the direction on top and the other sides follow the compass. Choose Plain, Long arrows or Railroad, then set the arrowhead, line weight, tail and center. There's even a compass rose.\n\n\n![](https://evansassoc-phr.com/mrr-keeper/blog/attachments/9F2572DE-354C-4C82-B2B3-8201AA30857F/img-1.png)\n\n\n### Six ready-made designs\n\nDirectional Sign and Full Page Fascia join Station Sign, Industry Placard, Track Tag and Fascia Card. Keep the ones you use and change them to suit.\n\n### Peel-off labels\n\nA design can print straight onto Avery label sheets, one sign per label. If your printer lands a little off, nudge it and print a test page to check.\n\n### Fascia cards and printing\n\n- A location with lots of tracks carries on to a second card marked (continued).\n- Fascia cards can include the location's description.\n- Click a spot on the page preview to start a part-used sheet there.\n- Search or pick a location type to find the locations you want fast.\n\nSee it all in the [Signs video](https://evansassoc-phr.com/mrr-keeper/videos/signs.html). New to Signs? Start with the [first Signs post](https://evansassoc-phr.com/mrr-keeper/blog/station-signs-track-tags-fascia-cards-from-your-locations.html).\n",
@@ -12,7 +27,7 @@
       "published_at" : "2026-12-07T20:59:26Z",
       "slug" : "signs-update-directional-signs-label-sheets",
       "title" : "Signs Update: Directional Signs, Label Sheets and More",
-      "updated_at" : "2026-12-07T20:59:26Z",
+      "updated_at" : "2026-12-07T20:59:42Z",
       "url" : "https://evansassoc-phr.com/mrr-keeper/blog/signs-update-directional-signs-label-sheets.html",
       "uuid" : "9F2572DE-354C-4C82-B2B3-8201AA30857F"
     },
