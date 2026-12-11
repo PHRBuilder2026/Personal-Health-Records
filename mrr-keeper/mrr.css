@@ -291,3 +291,54 @@ body.mrr-cf-lock { overflow: hidden; }
 
 /* Footer is just the copyright line; Contact moved to the top menu (Fred, 2026-11-29). */
 .site-footer .footer-bottom { margin-top: 0; padding-top: 0; border-top: none; }
+
+/* ── Blog list — laid out like the app's Blog screen (FI-1375, 2026-12-11) ──
+   Search box and First · Back · Page 1 of 5 · Next · Last on one line,
+   then the posts in one box, rows split by a line. Five to a page; the
+   paging script is written into the page by Builder's blog publisher. */
+.mrr-blog-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 16px;
+}
+.mrr-blog-bar input[type="search"] {
+  flex: 1 1 260px;
+  max-width: 380px;
+  font-size: 1.05rem;
+  color: #111;
+  padding: 9px 14px;
+  border: 1px solid var(--phr-green);
+  border-radius: 10px;
+  background: #fff;
+}
+.mrr-blog-pager { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.mrr-blog-pager button {
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: var(--phr-green-dark);
+  background: #fff;
+  border: 1.5px solid var(--phr-green);
+  border-radius: 999px;
+  padding: 7px 18px;
+  cursor: pointer;
+}
+.mrr-blog-pager button.mrr-blog-next { background: var(--phr-green); color: #fff; }
+.mrr-blog-pager button:disabled { opacity: 0.4; cursor: default; }
+.mrr-blog-page { font-size: 1.1rem; font-weight: 700; color: #111; padding: 0 6px; }
+.mrr-blog-list {
+  border: 1px solid var(--phr-border);
+  border-radius: 12px;
+  background: #fff;
+  overflow: hidden;
+}
+.mrr-blog-row { padding: 18px 24px; border-top: 1px solid var(--phr-border); }
+.mrr-blog-row:first-child { border-top: none; }
+.mrr-blog-date { font-size: 1.05rem; color: #111; margin: 0 0 6px; display: flex; align-items: center; gap: 8px; }
+.mrr-blog-row h2 { font-size: 1.3rem; font-weight: 700; line-height: 1.35; margin: 0 0 6px; }
+.mrr-blog-row h2 a { color: var(--mrr-head); }
+.mrr-blog-row h2 a:hover { text-decoration: underline; }
+.mrr-blog-summary { font-size: 1.05rem; color: #111; line-height: 1.55; margin: 0 0 10px; }
+.mrr-blog-read { font-size: 1.05rem; font-weight: 600; color: var(--phr-green); }
+.mrr-blog-none { font-size: 1.1rem; color: #111; }
+.mrr-blog-bar input[type="search"]::placeholder { color: #333; opacity: 1; }
