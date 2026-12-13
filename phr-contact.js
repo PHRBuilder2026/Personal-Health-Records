@@ -87,3 +87,42 @@
     if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', open); else open();
   }
 })();
+
+/* PHR off App Store sale (Fred, 2026-12-12). Every "Download on the App
+   Store" button opens this note instead of going to Apple. The Web Stats
+   click event still fires first. To restore, delete this block. */
+(function(){
+  var ov, lastFocus;
+  function build(){
+    ov = document.createElement('div');
+    ov.className = 'phr-cf-ov';
+    ov.hidden = true;
+    ov.innerHTML =
+      '<div class="phr-cf" role="dialog" aria-modal="true" aria-labelledby="phr-na-h" style="width:min(420px,100%);text-align:center">' +
+        '<h2 id="phr-na-h">Temporarily unavailable for purchase.</h2>' +
+        '<button type="button" class="phr-cf-send" style="margin:16px auto 6px">OK</button>' +
+      '</div>';
+    document.body.appendChild(ov);
+    ov.querySelector('button').addEventListener('click', close);
+    ov.addEventListener('click', function(e){ if (e.target === ov) close(); });
+    document.addEventListener('keydown', function(e){ if (e.key === 'Escape' && !ov.hidden) close(); });
+  }
+  function open(){
+    if (!ov) build();
+    lastFocus = document.activeElement;
+    ov.hidden = false;
+    document.body.classList.add('phr-cf-lock');
+    setTimeout(function(){ ov.querySelector('button').focus(); }, 0);
+  }
+  function close(){
+    ov.hidden = true;
+    document.body.classList.remove('phr-cf-lock');
+    if (lastFocus && lastFocus.focus) lastFocus.focus();
+  }
+  document.addEventListener('click', function(e){
+    var a = e.target.closest && e.target.closest('a[href*="apps.apple.com/app/phr-health-records"]');
+    if (!a) return;
+    e.preventDefault();
+    open();
+  });
+})();
