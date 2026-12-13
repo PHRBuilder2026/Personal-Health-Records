@@ -89,8 +89,8 @@
 })();
 
 /* PHR off App Store sale (Fred, 2026-12-12). Every "Download on the App
-   Store" button opens this note instead of going to Apple. The Web Stats
-   click event still fires first. To restore, delete this block. */
+   Store" button links to "#" (Apple address parked in data-store-url) and
+   opens this note. To restore, put the address back in href. */
 (function(){
   var ov, lastFocus;
   function build(){
@@ -120,9 +120,12 @@
     if (lastFocus && lastFocus.focus) lastFocus.focus();
   }
   document.addEventListener('click', function(e){
-    var a = e.target.closest && e.target.closest('a[href*="apps.apple.com/app/phr-health-records"]');
+    var a = e.target.closest && e.target.closest('[data-phr-unavailable]');
     if (!a) return;
     e.preventDefault();
+    e.stopPropagation();
+    // Keep the Web Stats count the old store link used to send.
+    try { if (typeof gtag === 'function') gtag('event', 'app_store_click', { link_url: a.getAttribute('data-store-url'), link_domain: 'apps.apple.com', transport_type: 'beacon' }); } catch (err) {}
     open();
   });
 })();
