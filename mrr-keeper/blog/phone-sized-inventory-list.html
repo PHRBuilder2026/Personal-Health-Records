@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>New: A Phone-Sized Inventory List for Your Pocket — MRR Blog</title>
+  <meta name="description" content="Ever stood at a train show or hobby shop holding a boxcar, wondering if you already own it? Inventory now prints a list sized for your iPhone screen. You send it to your phone, and it&#39;s there whenever you need it. There&#39;s no second app to buy, nothing to sign into, and nothing to keep in sync. It works with no signal in a crowded hall, and it holds exactly the items you picked, not your whole collection crammed onto a small screen.">
+  <meta property="og:title" content="New: A Phone-Sized Inventory List for Your Pocket">
+  <meta property="og:description" content="Ever stood at a train show or hobby shop holding a boxcar, wondering if you already own it? Inventory now prints a list sized for your iPhone screen. You send it to your phone, and it&#39;s there whenever you need it. There&#39;s no second app to buy, nothing to sign into, and nothing to keep in sync. It works with no signal in a crowded hall, and it holds exactly the items you picked, not your whole collection crammed onto a small screen.">
+  <meta property="og:type" content="article">
+  <meta property="article:published_time" content="2026-12-13">
+  <meta property="og:image" content="https://evansassoc-phr.com/mrr-keeper/images/tr-screen-01.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="../../style.css">
+<!-- Google Analytics 4 (FI-583) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-18QZHJX2EM"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  // Fred's own browsers don't count (FI-1253) — set on mrr-keeper/this-is-me.html.
+  try { if (localStorage.getItem('fweNoStats') === '1') window['ga-disable-G-18QZHJX2EM'] = true; } catch (e) {}
+  // Anonymous visitor ID (Builder Web Stats: Visitor Trails, 2026-12-04).
+  // A random number kept in this browser only — no name, email or account.
+  // Railroad site only: rides along on every page open and screen click.
+  window.fweVisitorId = function () {
+    try {
+      var v = localStorage.getItem('fweVid');
+      if (!v) {
+        v = (window.crypto && crypto.randomUUID) ? crypto.randomUUID().replace(/-/g, '').slice(0, 16)
+          : (Date.now().toString(16) + Math.random().toString(16).slice(2)).slice(0, 16);
+        localStorage.setItem('fweVid', v);
+      }
+      return v;
+    } catch (e) { return ''; }
+  };
+  var fweCfg = {};
+  if (location.pathname.indexOf('/mrr-keeper') === 0) {
+    try { var fweV = window.fweVisitorId(); if (fweV) { fweCfg.visitor_id = fweV; gtag('set', { visitor_id: fweV }); } } catch (e) {}
+  }
+  gtag('config', 'G-18QZHJX2EM', fweCfg);
+  // App Store button taps -> 'app_store_click' (Builder Web Stats, 2026-10-31).
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href*="apps.apple.com"]');
+    if (!a || typeof gtag !== 'function') return;
+    try { gtag('event', 'app_store_click', { link_url: a.href, link_domain: 'apps.apple.com', transport_type: 'beacon' }); } catch (err) {}
+  }, true);
+</script>
+  <link rel="stylesheet" href="../mrr.css?v=20261211">
+</head>
+<body>
+
+<nav class="site-nav">
+  <div class="nav-inner">
+    <a href="../index.html" class="nav-logo">
+      <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <rect width="32" height="32" rx="8" fill="#2E8B57"/>
+        <text x="16" y="21" font-size="11" font-weight="700" fill="white" text-anchor="middle" font-family="-apple-system, Helvetica, Arial, sans-serif">MRR</text>
+      </svg>
+      Model Railroad Record Keeper
+    </a>
+    <button class="nav-toggle" onclick="document.querySelector('.nav-links').classList.toggle('open')">&#9776;</button>
+    <ul class="nav-links">
+      <li><a href="../index.html">Home</a></li>
+      <li><a href="../features.html">Features</a></li>
+      <li><a href="../jmri.html">JMRI</a></li>
+      <li><a href="../videos/index.html">Videos</a></li>
+      <li><a href="index.html" class="active">Blog</a></li>
+      <li><a href="../support.html">Support</a></li>
+      <li><a href="../privacy.html">Privacy</a></li>
+      <li><a href="../support.html#contact" data-mrr-contact>Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<section class="mrr-banner">
+  <h1>New: A Phone-Sized Inventory List for Your Pocket</h1>
+  <p>12/13/2026 &nbsp;·&nbsp; Version 3.6</p>
+  <a class="mrr-buy" href="https://apps.apple.com/app/id6781682822">On the App Store</a>
+</section>
+<article class="blog-post">
+
+
+
+  <div class="blog-post-body">
+<h2>Your inventory, in your pocket</h2>
+
+<p>Ever stood at a train show or hobby shop holding a boxcar, wondering if you already own it? Inventory now prints a list sized for your iPhone screen. You send it to your phone, and it&#39;s there whenever you need it. There&#39;s no second app to buy, nothing to sign into, and nothing to keep in sync. It works with no signal in a crowded hall, and it holds exactly the items you picked, not your whole collection crammed onto a small screen.</p>
+
+<figure class="blog-image" style="margin:1.4em 0;text-align:center;">
+  <img src="attachments/28605880-E54A-43C0-A4E2-457BA0FC26DF/img-1.png" loading="lazy" style="max-width:100%;height:auto;border-radius:8px;">
+</figure>
+
+<h3>Making the list</h3>
+
+<ol>
+  <li>Open <strong>Inventory</strong> and filter it down to what you care about — say, Rolling Stock, or one road name.</li>
+  <li>Tap <strong>Print</strong>, then <strong>Phone — Standard</strong> or <strong>Phone — Custom View</strong>.</li>
+  <li>In the preview, tap <strong>Share</strong>, then <strong>AirDrop</strong>, and pick your iPhone.</li>
+</ol>
+
+<p><strong>Standard</strong> gives each item three short lines: the name, its ID # and Road #, and the maker, with the quantity when you have more than one. It follows whatever the screen is showing, including your filters and sort.</p>
+
+<h3>Build a view just for your phone</h3>
+
+<p>Want different fields? Make a <strong>custom view</strong>. Open <strong>View</strong>, choose <strong>Manage Views</strong>, and create one with only the columns you&#39;d want at a show, such as name, road number and color. You can give the view its own filter and sort too.</p>
+
+<p>Then choose <strong>Phone — Custom View</strong> and pick it. Each item prints the name in bold, then one short line per column. The view&#39;s filter and sort apply on top of whatever you&#39;ve picked in the pulldowns above the list.</p>
+
+<figure class="blog-image" style="margin:1.4em 0;text-align:center;">
+  <img src="attachments/28605880-E54A-43C0-A4E2-457BA0FC26DF/img-2.png" loading="lazy" style="max-width:100%;height:auto;border-radius:8px;">
+</figure>
+
+<h3>Where it lands on your iPhone</h3>
+
+<p>AirDrop usually drops it in the <strong>Files</strong> app, in the <strong>Downloads</strong> folder. Tap <strong>Recents</strong> in Files and it should be near the top. Long-press it and choose <strong>Favorite</strong> so it&#39;s one tap away next time.</p>
+
+<h3>Finding one item fast</h3>
+
+<p>Open the list in Files, tap the <strong>magnifying glass</strong>, and type a name or part number. You&#39;ll get every match.</p>
+
+<h3>Keep it fresh</h3>
+
+<p>The list is a snapshot. After a buying spree, make a new one and send it over again.</p>
+  </div>
+
+  <p class="blog-post-back"><a href="index.html">&larr; All posts</a></p>
+</article>
+
+<footer class="site-footer">
+    <div class="footer-bottom">
+      &copy; 2026 Evans &amp; Associates PHR, LLC. All rights reserved.
+    </div>
+    <script src="../mrr-contact.js?v=20261127" defer></script>
+  </footer>
+
+</body>
+</html>
