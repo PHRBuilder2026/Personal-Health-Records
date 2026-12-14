@@ -323,6 +323,8 @@ body.mrr-cf-lock { overflow: hidden; }
 .mrr-blog-pager button.mrr-blog-next { background: var(--phr-green); color: #fff; }
 .mrr-blog-pager button:disabled { opacity: 0.4; cursor: default; }
 .mrr-blog-page { font-size: 1.1rem; font-weight: 700; color: #111; padding: 0 6px; }
+/* Page buttons below the post list, centered (2026-12-14). */
+.mrr-blog-pager-bottom { justify-content: center; margin: 24px 0 8px; }
 .mrr-blog-list {
   border: 1px solid var(--phr-border);
   border-radius: 12px;
