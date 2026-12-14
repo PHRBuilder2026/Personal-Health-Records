@@ -77,6 +77,13 @@
   <div class="blog-grid">
   <div class="mrr-blog-bar">
     <input type="search" id="mrrBlogSearch" placeholder="Search posts" aria-label="Search posts">
+    <div class="mrr-blog-pager">
+      <button type="button" data-go="first">First</button>
+      <button type="button" data-go="back">Back</button>
+      <span class="mrr-blog-page"></span>
+      <button type="button" data-go="next" class="mrr-blog-next">Next</button>
+      <button type="button" data-go="last">Last</button>
+    </div>
   </div>
   <div class="mrr-blog-list" id="mrrBlogList">
   <article class="mrr-blog-row" data-search="new: a phone-sized inventory list for your pocket ever stood at a train show or hobby shop holding a boxcar, wondering if you already own it? inventory now prints a list sized for your iphone screen. you send it to your phone, and it&#39;s there whenever you need it. there&#39;s no second app to buy, nothing to sign into, and nothing to keep in sync. it works with no signal in a crowded hall, and it holds exactly the items you picked, not your whole collection crammed onto a small screen.">
@@ -173,7 +180,7 @@
     <div class="mrr-blog-pager mrr-blog-pager-bottom">
       <button type="button" data-go="first">First</button>
       <button type="button" data-go="back">Back</button>
-      <span id="mrrBlogPage" class="mrr-blog-page"></span>
+      <span class="mrr-blog-page"></span>
       <button type="button" data-go="next" class="mrr-blog-next">Next</button>
       <button type="button" data-go="last">Last</button>
     </div>
@@ -183,7 +190,7 @@
     var per = 5;
     var rows = Array.prototype.slice.call(document.querySelectorAll('.mrr-blog-row'));
     var box = document.getElementById('mrrBlogSearch');
-    var label = document.getElementById('mrrBlogPage');
+    var labels = document.querySelectorAll('.mrr-blog-page');
     var none = document.getElementById('mrrBlogNone');
     var list = document.getElementById('mrrBlogList');
     var page = 0;
@@ -198,7 +205,7 @@
       if (page < 0) page = 0;
       rows.forEach(function (r) { r.hidden = true; });
       s.slice(page * per, page * per + per).forEach(function (r) { r.hidden = false; });
-      label.textContent = 'Page ' + (page + 1) + ' of ' + pages;
+      labels.forEach(function (l) { l.textContent = 'Page ' + (page + 1) + ' of ' + pages; });
       none.hidden = s.length > 0;
       list.hidden = s.length === 0;
       document.querySelectorAll('.mrr-blog-pager button').forEach(function (b) {
