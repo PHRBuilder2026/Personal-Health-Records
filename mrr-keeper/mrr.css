@@ -75,30 +75,27 @@
   max-width: 900px;
   opacity: 1;
 }
-/* "On the App Store" pill, top-right corner of a banner (Features).
+/* Apple's official "Download on the App Store" badge, top-right corner of
+   a banner (2026-12-14, replaced the green "On the App Store" pill).
    Pinned to the corner so the banner keeps its height. On narrow screens
-   it drops under the subtitle instead. */
+   it drops under the subtitle instead. Badge art: images/app-store-badge.svg
+   — Apple's artwork, don't recolor or edit it. */
 .mrr-banner .mrr-buy {
   position: absolute;
   top: 10px;
   right: 24px;
-  background: var(--phr-green);
-  color: #fff !important;
+  display: block;
+  line-height: 0;
   text-decoration: none;
-  padding: 8px 18px;
-  border-radius: 999px;
-  font-weight: 700;
-  font-size: 1rem;
-  line-height: 1.2;
-  box-shadow: 0 2px 6px rgba(0,0,0,.15);
 }
-.mrr-banner .mrr-buy:hover { background: var(--phr-green-dark); }
+.mrr-banner .mrr-buy img { display: block; height: 44px; width: auto; }
+.mrr-banner .mrr-buy:hover { opacity: .85; }
 @media (max-width: 700px) {
   .mrr-banner .mrr-buy { position: static; display: inline-block; margin-top: 12px; }
 }
-/* Side padding keeps the centered title clear of the App Store pill.
+/* Side padding keeps the centered title clear of the App Store badge.
    The app icon moved up to the top bar 2026-11-25. */
-.mrr-banner { position: relative; padding-left: 120px; padding-right: 120px; }
+.mrr-banner { position: relative; padding-left: 170px; padding-right: 170px; }
 @media (max-width: 700px) {
   .mrr-banner { padding-left: 24px; padding-right: 24px; }
 }
