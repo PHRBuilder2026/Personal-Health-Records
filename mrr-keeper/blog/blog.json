@@ -1,5 +1,5 @@
 {
-  "generated_at" : "2026-12-14T00:19:42Z",
+  "generated_at" : "2026-12-14T14:30:04Z",
   "posts" : [
     {
       "app" : "Track Runner",
@@ -12,9 +12,10 @@
       "published_at" : "2026-12-14T00:19:42Z",
       "slug" : "phone-sized-inventory-list",
       "title" : "New: A Phone-Sized Inventory List for Your Pocket",
-      "updated_at" : "2026-12-14T00:19:42Z",
+      "updated_at" : "2026-12-14T00:19:45Z",
       "url" : "https://evansassoc-phr.com/mrr-keeper/blog/phone-sized-inventory-list.html",
-      "uuid" : "28605880-E54A-43C0-A4E2-457BA0FC26DF"
+      "uuid" : "28605880-E54A-43C0-A4E2-457BA0FC26DF",
+      "version" : "3.7"
     },
     {
       "app" : "Track Runner",
@@ -29,7 +30,8 @@
       "title" : "Adding Inventory from a Photo of the Box",
       "updated_at" : "2026-12-11T05:36:43Z",
       "url" : "https://evansassoc-phr.com/mrr-keeper/blog/adding-inventory-from-photo-of-box.html",
-      "uuid" : "2FDC95DB-877A-401C-A295-8433153BA659"
+      "uuid" : "2FDC95DB-877A-401C-A295-8433153BA659",
+      "version" : "3.6"
     },
     {
       "app" : "Track Runner",
@@ -44,7 +46,8 @@
       "title" : "Keep Model Railroad Record Keeper Up to Date",
       "updated_at" : "2026-12-09T18:21:17Z",
       "url" : "https://evansassoc-phr.com/mrr-keeper/blog/keep-model-railroad-record-keeper-up-to-date.html",
-      "uuid" : "18A0A0EF-8C98-45C0-B39F-CAA60F472A0C"
+      "uuid" : "18A0A0EF-8C98-45C0-B39F-CAA60F472A0C",
+      "version" : "3.5"
     },
     {
       "app" : "Track Runner",
@@ -59,7 +62,8 @@
       "title" : "Signs Update: Directional Signs, Label Sheets and More",
       "updated_at" : "2026-12-07T20:59:42Z",
       "url" : "https://evansassoc-phr.com/mrr-keeper/blog/signs-update-directional-signs-label-sheets.html",
-      "uuid" : "9F2572DE-354C-4C82-B2B3-8201AA30857F"
+      "uuid" : "9F2572DE-354C-4C82-B2B3-8201AA30857F",
+      "version" : "3.4"
     },
     {
       "app" : "Track Runner",
@@ -74,7 +78,8 @@
       "title" : "Custom Views: See Your Roster Your Way",
       "updated_at" : "2026-11-24T14:24:49Z",
       "url" : "https://evansassoc-phr.com/mrr-keeper/blog/custom-views-see-your-roster-your-way.html",
-      "uuid" : "6A68D2E1-4DE4-475D-9BEF-AB5A92A1563D"
+      "uuid" : "6A68D2E1-4DE4-475D-9BEF-AB5A92A1563D",
+      "version" : "3.1"
     },
     {
       "app" : "Track Runner",
@@ -89,7 +94,8 @@
       "title" : "Yard Office How-To Videos, Right from Help",
       "updated_at" : "2026-11-23T03:53:51Z",
       "url" : "https://evansassoc-phr.com/mrr-keeper/blog/yard-office-how-to-videos-right-from-help.html",
-      "uuid" : "F2B17878-696D-4C3E-BEA8-535FE21F5C1E"
+      "uuid" : "F2B17878-696D-4C3E-BEA8-535FE21F5C1E",
+      "version" : "3.1"
     },
     {
       "app" : "Track Runner",
@@ -104,7 +110,8 @@
       "title" : "New in 3.0: Yard Office and Two Types of Switch Lists",
       "updated_at" : "2026-11-21T21:00:15Z",
       "url" : "https://evansassoc-phr.com/mrr-keeper/blog/new-in-3-0-yard-office-two-types-of-switch-lists.html",
-      "uuid" : "E39F46F5-879A-488F-A888-F80454548373"
+      "uuid" : "E39F46F5-879A-488F-A888-F80454548373",
+      "version" : "3.0"
     },
     {
       "app" : "Track Runner",
@@ -119,7 +126,8 @@
       "title" : "Station Signs, Track Tags, and Fascia Cards — Printed From Your Locations",
       "updated_at" : "2026-11-15T15:42:05Z",
       "url" : "https://evansassoc-phr.com/mrr-keeper/blog/station-signs-track-tags-fascia-cards-from-your-locations.html",
-      "uuid" : "090A723C-1E10-4815-981E-7BEABE4D9C60"
+      "uuid" : "090A723C-1E10-4815-981E-7BEABE4D9C60",
+      "version" : "2.8"
     },
     {
       "app" : "Track Runner",
@@ -134,7 +142,8 @@
       "title" : "New in 2.6: Car Cards and Waybills for Your Operating Sessions",
       "updated_at" : "2026-10-31T11:02:58Z",
       "url" : "https://evansassoc-phr.com/mrr-keeper/blog/new-in-2-6-car-cards-and-waybills.html",
-      "uuid" : "9DDB1009-447D-418D-ABFA-B4C130E31103"
+      "uuid" : "9DDB1009-447D-418D-ABFA-B4C130E31103",
+      "version" : "2.6"
     },
     {
       "app" : "Track Runner",
@@ -149,7 +158,8 @@
       "title" : "The Name Behind Model Railroad Record Keeper",
       "updated_at" : "2026-08-29T13:12:17Z",
       "url" : "https://evansassoc-phr.com/mrr-keeper/blog/name-behind-model-railroad-record-keeper.html",
-      "uuid" : "A8BF80A8-F359-4225-A4E5-A055E240D7DC"
+      "uuid" : "A8BF80A8-F359-4225-A4E5-A055E240D7DC",
+      "version" : "2.5"
     },
     {
       "app" : "Track Runner",

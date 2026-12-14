@@ -1,5 +1,5 @@
 {
-  "generated_at" : "2026-12-14T00:19:42Z",
+  "generated_at" : "2026-12-14T14:30:04Z",
   "posts" : [
     {
       "app" : "PHR",
@@ -14,7 +14,8 @@
       "title" : "Morning and Evening Pill Totals: What's New in PHR 2.6",
       "updated_at" : "2026-11-23T03:54:16Z",
       "url" : "https://evansassoc-phr.com/blog/morning-evening-pill-totals-whats-new-phr-2-6.html",
-      "uuid" : "16BAAE3B-9912-41A2-9A83-5A5415400594"
+      "uuid" : "16BAAE3B-9912-41A2-9A83-5A5415400594",
+      "version" : "2.6"
     },
     {
       "app" : "PHR",
@@ -29,7 +30,8 @@
       "title" : "Change History and Custom Views: Medications in PHR 2.5",
       "updated_at" : "2026-11-15T16:04:13Z",
       "url" : "https://evansassoc-phr.com/blog/change-history-custom-views-medications-phr-2-5.html",
-      "uuid" : "2A262541-3158-4514-9C19-637337ACC491"
+      "uuid" : "2A262541-3158-4514-9C19-637337ACC491",
+      "version" : "2.5"
     },
     {
       "app" : "PHR",
@@ -44,7 +46,8 @@
       "title" : "Ask AI Gets an Update: New Models and Easier Gemini Setup",
       "updated_at" : "2026-10-23T11:54:25Z",
       "url" : "https://evansassoc-phr.com/blog/ask-ai-update-new-models-easier-gemini-setup.html",
-      "uuid" : "EDA7F594-7781-4F10-9C36-91EF116F0450"
+      "uuid" : "EDA7F594-7781-4F10-9C36-91EF116F0450",
+      "version" : "2.4"
     },
     {
       "app" : "PHR",
@@ -59,7 +62,8 @@
       "title" : "Stop, Restart, and Keep the History: Medications in PHR 2.4",
       "updated_at" : "2026-10-23T11:54:15Z",
       "url" : "https://evansassoc-phr.com/blog/stop-restart-keep-history-medications.html",
-      "uuid" : "73081088-9098-4BA1-9F95-B8F769D212DB"
+      "uuid" : "73081088-9098-4BA1-9F95-B8F769D212DB",
+      "version" : "2.4"
     },
     {
       "app" : "PHR",
@@ -74,7 +78,8 @@
       "title" : "A Fresh Look for Every Record Screen",
       "updated_at" : "2026-10-23T11:54:07Z",
       "url" : "https://evansassoc-phr.com/blog/fresh-look-every-record-screen.html",
-      "uuid" : "1E63D053-6CAA-4950-9AF4-9058BF166777"
+      "uuid" : "1E63D053-6CAA-4950-9AF4-9058BF166777",
+      "version" : "2.4"
     },
     {
       "app" : "PHR",
@@ -104,7 +109,8 @@
       "title" : "Vitals, Sleep, and ECG: Importing Your Apple Watch Data",
       "updated_at" : "2026-07-15T23:17:09Z",
       "url" : "https://evansassoc-phr.com/blog/importing-apple-watch-data.html",
-      "uuid" : "4DC77987-3BE7-43C7-8F3F-218F3282791F"
+      "uuid" : "4DC77987-3BE7-43C7-8F3F-218F3282791F",
+      "version" : "2.3"
     },
     {
       "app" : "PHR",
