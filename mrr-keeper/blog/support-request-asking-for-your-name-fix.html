@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Support request Error - Name missing  — MRR Blog</title>
+  <meta name="description" content="If you updated to version 3.7 and the app won&#39;t let you send a support request, it&#39;s because the update cleared your user name. You can fix it in under a minute.">
+  <meta property="og:title" content="Support request Error - Name missing ">
+  <meta property="og:description" content="If you updated to version 3.7 and the app won&#39;t let you send a support request, it&#39;s because the update cleared your user name. You can fix it in under a minute.">
+  <meta property="og:type" content="article">
+  <meta property="article:published_time" content="2026-12-16">
+  <meta property="og:image" content="https://evansassoc-phr.com/mrr-keeper/images/tr-screen-01.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="../../style.css">
+<!-- Google Analytics 4 (FI-583) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-18QZHJX2EM"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  // Fred's own browsers don't count (FI-1253) — set on mrr-keeper/this-is-me.html.
+  try { if (localStorage.getItem('fweNoStats') === '1') window['ga-disable-G-18QZHJX2EM'] = true; } catch (e) {}
+  // Anonymous visitor ID (Builder Web Stats: Visitor Trails, 2026-12-04).
+  // A random number kept in this browser only — no name, email or account.
+  // Railroad site only: rides along on every page open and screen click.
+  window.fweVisitorId = function () {
+    try {
+      var v = localStorage.getItem('fweVid');
+      if (!v) {
+        v = (window.crypto && crypto.randomUUID) ? crypto.randomUUID().replace(/-/g, '').slice(0, 16)
+          : (Date.now().toString(16) + Math.random().toString(16).slice(2)).slice(0, 16);
+        localStorage.setItem('fweVid', v);
+      }
+      return v;
+    } catch (e) { return ''; }
+  };
+  var fweCfg = {};
+  if (location.pathname.indexOf('/mrr-keeper') === 0) {
+    try { var fweV = window.fweVisitorId(); if (fweV) { fweCfg.visitor_id = fweV; gtag('set', { visitor_id: fweV }); } } catch (e) {}
+  }
+  gtag('config', 'G-18QZHJX2EM', fweCfg);
+  // App Store button taps -> 'app_store_click' (Builder Web Stats, 2026-10-31).
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href*="apps.apple.com"]');
+    if (!a || typeof gtag !== 'function') return;
+    try { gtag('event', 'app_store_click', { link_url: a.href, link_domain: 'apps.apple.com', transport_type: 'beacon' }); } catch (err) {}
+  }, true);
+</script>
+  <link rel="stylesheet" href="../mrr.css?v=20261211">
+</head>
+<body>
+
+<nav class="site-nav">
+  <div class="nav-inner">
+    <a href="../index.html" class="nav-logo">
+      <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <rect width="32" height="32" rx="8" fill="#2E8B57"/>
+        <text x="16" y="21" font-size="11" font-weight="700" fill="white" text-anchor="middle" font-family="-apple-system, Helvetica, Arial, sans-serif">MRR</text>
+      </svg>
+      Model Railroad Record Keeper
+    </a>
+    <button class="nav-toggle" onclick="document.querySelector('.nav-links').classList.toggle('open')">&#9776;</button>
+    <ul class="nav-links">
+      <li><a href="../index.html">Home</a></li>
+      <li><a href="../features.html">Features</a></li>
+      <li><a href="../jmri.html">JMRI</a></li>
+      <li><a href="../videos/index.html">Videos</a></li>
+      <li><a href="index.html" class="active">Blog</a></li>
+      <li><a href="../support.html">Support</a></li>
+      <li><a href="../privacy.html">Privacy</a></li>
+      <li><a href="../support.html#contact" data-mrr-contact>Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<section class="mrr-banner">
+  <h1>Support request Error - Name missing </h1>
+  <p>12/16/2026 &nbsp;·&nbsp; v3.7 <span class="blog-badge important">Important</span></p>
+</section>
+<article class="blog-post">
+
+
+
+  <div class="blog-post-body">
+<h2>Your name is missing — here&#39;s how to put it back</h2>
+
+<p>If you updated to version 3.7 and the app won&#39;t let you send a support request, it&#39;s because the update cleared your user name. You can fix it in under a minute.</p>
+
+<h3>What happened</h3>
+
+<p>Version 3.7 gave each railroad its own user name. The new names started out blank, and your old one wasn&#39;t copied over. A support request needs a name, so the app stopped you, and the message sent you to a Settings page that doesn&#39;t exist. Sorry about that.</p>
+
+<h3>How to fix it</h3>
+
+<ol>
+  <li>Open <strong>Settings</strong>, near the bottom of the menu on the left.</li>
+  <li>Open <strong>Your Railroad</strong>, then <strong>General</strong>.</li>
+  <li>Type your name in the User box and tap Save.</li>
+</ol>
+
+<p>If you have more than one railroad, switch to each one and do the same. Then tap the envelope and your request will go through.</p>
+
+<h3>Coming in the next update</h3>
+
+<p>The next version puts your old name back for you. If your name is ever missing again, you&#39;ll be able to type it right on the support form.</p>
+
+<p>Thanks to the customer who emailed me directly at Fred@evansassoc-phr.com to let me know.</p>
+  </div>
+
+  <p class="blog-post-back"><a href="index.html">&larr; All posts</a></p>
+</article>
+
+<footer class="site-footer">
+    <div class="footer-bottom">
+      &copy; 2026 Evans &amp; Associates PHR, LLC. All rights reserved.
+    </div>
+    <script src="../mrr-contact.js?v=20261127" defer></script>
+  </footer>
+
+</body>
+</html>

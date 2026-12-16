@@ -1,6 +1,22 @@
 {
-  "generated_at" : "2026-12-14T23:52:46Z",
+  "generated_at" : "2026-12-16T17:39:02Z",
   "posts" : [
+    {
+      "app" : "Track Runner",
+      "body" : "## Your name is missing — here's how to put it back\n\nIf you updated to version 3.7 and the app won't let you send a support request, it's because the update cleared your user name. You can fix it in under a minute.\n\n### What happened\n\nVersion 3.7 gave each railroad its own user name. The new names started out blank, and your old one wasn't copied over. A support request needs a name, so the app stopped you, and the message sent you to a Settings page that doesn't exist. Sorry about that.\n\n### How to fix it\n\n1. Open **Settings**, near the bottom of the menu on the left.\n2. Open **Your Railroad**, then **General**.\n3. Type your name in the User box and tap Save.\n\nIf you have more than one railroad, switch to each one and do the same. Then tap the envelope and your request will go through.\n\n### Coming in the next update\n\nThe next version puts your old name back for you. If your name is ever missing again, you'll be able to type it right on the support form.\n\nThanks to the customer who emailed me directly at Fred@evansassoc-phr.com to let me know.\n",
+      "body_plain" : "Your name is missing — here's how to put it back\n\nIf you updated to version 3.7 and the app won't let you send a support request, it's because the update cleared your user name. You can fix it in under a minute.\n\n### What happened\n\nVersion 3.7 gave each railroad its own user name. The new names started out blank, and your old one wasn't copied over. A support request needs a name, so the app stopped you, and the message sent you to a Settings page that doesn't exist. Sorry about that.\n\n### How to fix it\n\n1. Open Settings, near the bottom of the menu on the left.\n2. Open Your Railroad, then General.\n3. Type your name in the User box and tap Save.\n\nIf you have more than one railroad, switch to each one and do the same. Then tap the envelope and your request will go through.\n\n### Coming in the next update\n\nThe next version puts your old name back for you. If your name is ever missing again, you'll be able to type it right on the support form.\n\nThanks to the customer who emailed me directly at Fred@evansassoc-phr.com to let me know.",
+      "date_published" : "2026-12-16",
+      "excerpt" : "If you updated to version 3.7 and the app won't let you send a support request, it's because the update cleared your user name. You can fix it in under a minute.",
+      "id" : 34,
+      "important" : true,
+      "published_at" : "2026-12-16T17:39:02Z",
+      "slug" : "support-request-asking-for-your-name-fix",
+      "title" : "Support request Error - Name missing ",
+      "updated_at" : "2026-12-16T17:39:02Z",
+      "url" : "https://evansassoc-phr.com/mrr-keeper/blog/support-request-asking-for-your-name-fix.html",
+      "uuid" : "3386331D-84CF-4B50-8E5A-103C234A13BD",
+      "version" : "3.7"
+    },
     {
       "app" : "Track Runner",
       "body" : "## Your cars are there — a filter is hiding them\n\nIf you added cars with **From Photo** and some of them never showed up on the Rolling Stock screen, they aren't lost. They're hidden by a filter, and one tap brings them back.\n\n### What happened\n\nThe From Photo screen had a Price box. Anything typed there was treated as an *asking* price, so the app marked the car For Sale. The Rolling Stock screen's **For Sale** filter starts out set to No, which hides every car marked for sale. The car was copied correctly — it just wasn't shown.\n\nThat's also why pressing Copy to Rolling Stock again said the car was already copied.\n\n### How to get them back\n\n1. Open the Rolling Stock screen.\n2. Set the For Sale filter to **All**.\n3. Open each missing car and set For Sale back to No, if you're not selling it.\n\n### Coming in the next release\n\nA fix is on the way in the next update:\n\n- From Photo will no longer have a Price box. A price read off a box will go into Value Each, which is what you paid.\n- If a car you copy is hidden by a filter, the message will say which filter and how to show it.\n\nUntil then, the steps above will bring your cars back.\n\nThanks to the customer who reported this and helped track it down.\n",
@@ -12,9 +28,10 @@
       "published_at" : "2026-12-14T23:52:46Z",
       "slug" : "cars-missing-rolling-stock-after-from-photo",
       "title" : "Cars missing from Rolling Stock after Add from Photo",
-      "updated_at" : "2026-12-14T23:52:46Z",
+      "updated_at" : "2026-12-15T12:25:28Z",
       "url" : "https://evansassoc-phr.com/mrr-keeper/blog/cars-missing-rolling-stock-after-from-photo.html",
-      "uuid" : "3CD72BE0-5CAC-4C8D-A8A2-3A52174B86A2"
+      "uuid" : "3CD72BE0-5CAC-4C8D-A8A2-3A52174B86A2",
+      "version" : "3.6"
     },
     {
       "app" : "Track Runner",
