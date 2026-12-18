@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>New Feature — Up to 10 Photos on Every Loco, Car, Item and Location — MRR Blog</title>
+  <meta name="description" content="One photo is rarely enough. You want the side view, the other side, the detail on the cab, the box it came in. Model Railroad Record Keeper now has a Photos tab on locomotives, cars, inventory items and locations, with room for up to 10 extra photos each, and they take up almost no space in the app.">
+  <meta property="og:title" content="New Feature — Up to 10 Photos on Every Loco, Car, Item and Location">
+  <meta property="og:description" content="One photo is rarely enough. You want the side view, the other side, the detail on the cab, the box it came in. Model Railroad Record Keeper now has a Photos tab on locomotives, cars, inventory items and locations, with room for up to 10 extra photos each, and they take up almost no space in the app.">
+  <meta property="og:type" content="article">
+  <meta property="article:published_time" content="2026-12-18">
+  <meta property="og:image" content="https://evansassoc-phr.com/mrr-keeper/images/tr-screen-01.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="../../style.css">
+<!-- Google Analytics 4 (FI-583) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-18QZHJX2EM"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  // Fred's own browsers don't count (FI-1253) — set on mrr-keeper/this-is-me.html.
+  try { if (localStorage.getItem('fweNoStats') === '1') window['ga-disable-G-18QZHJX2EM'] = true; } catch (e) {}
+  // Anonymous visitor ID (Builder Web Stats: Visitor Trails, 2026-12-04).
+  // A random number kept in this browser only — no name, email or account.
+  // Railroad site only: rides along on every page open and screen click.
+  window.fweVisitorId = function () {
+    try {
+      var v = localStorage.getItem('fweVid');
+      if (!v) {
+        v = (window.crypto && crypto.randomUUID) ? crypto.randomUUID().replace(/-/g, '').slice(0, 16)
+          : (Date.now().toString(16) + Math.random().toString(16).slice(2)).slice(0, 16);
+        localStorage.setItem('fweVid', v);
+      }
+      return v;
+    } catch (e) { return ''; }
+  };
+  var fweCfg = {};
+  if (location.pathname.indexOf('/mrr-keeper') === 0) {
+    try { var fweV = window.fweVisitorId(); if (fweV) { fweCfg.visitor_id = fweV; gtag('set', { visitor_id: fweV }); } } catch (e) {}
+  }
+  gtag('config', 'G-18QZHJX2EM', fweCfg);
+  // App Store button taps -> 'app_store_click' (Builder Web Stats, 2026-10-31).
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href*="apps.apple.com"]');
+    if (!a || typeof gtag !== 'function') return;
+    try { gtag('event', 'app_store_click', { link_url: a.href, link_domain: 'apps.apple.com', transport_type: 'beacon' }); } catch (err) {}
+  }, true);
+</script>
+  <link rel="stylesheet" href="../mrr.css?v=20261211">
+</head>
+<body>
+
+<nav class="site-nav">
+  <div class="nav-inner">
+    <a href="../index.html" class="nav-logo">
+      <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <rect width="32" height="32" rx="8" fill="#2E8B57"/>
+        <text x="16" y="21" font-size="11" font-weight="700" fill="white" text-anchor="middle" font-family="-apple-system, Helvetica, Arial, sans-serif">MRR</text>
+      </svg>
+      Model Railroad Record Keeper
+    </a>
+    <button class="nav-toggle" onclick="document.querySelector('.nav-links').classList.toggle('open')">&#9776;</button>
+    <ul class="nav-links">
+      <li><a href="../index.html">Home</a></li>
+      <li><a href="../features.html">Features</a></li>
+      <li><a href="../jmri.html">JMRI</a></li>
+      <li><a href="../videos/index.html">Videos</a></li>
+      <li><a href="index.html" class="active">Blog</a></li>
+      <li><a href="../support.html">Support</a></li>
+      <li><a href="../privacy.html">Privacy</a></li>
+      <li><a href="../support.html#contact" data-mrr-contact>Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<section class="mrr-banner">
+  <h1>New Feature — Up to 10 Photos on Every Loco, Car, Item and Location</h1>
+  <p>12/18/2026</p>
+</section>
+<article class="blog-post">
+
+
+
+  <div class="blog-post-body">
+<h2>More photos, almost no space</h2>
+
+<p>One photo is rarely enough. You want the side view, the other side, the detail on the cab, the box it came in. Model Railroad Record Keeper now has a Photos tab on locomotives, cars, inventory items and locations, with room for up to 10 extra photos each, and they take up almost no space in the app.</p>
+
+<h3>Why it stays small</h3>
+
+<p>The extra photos aren&#39;t copied into the app. Each one is a <strong>link</strong> to the picture in your photo library, plus a small preview. The full-size photo stays in Photos, where it already lives, so a roster of 300 cars with a few photos each won&#39;t swell the app or your backups.</p>
+
+<p>The app never changes your photo library. Removing a photo from the tab only removes the link.</p>
+
+<p>If you use iCloud Photos, links you add on your iPad open on your Mac too. If a photo can&#39;t be found on a device, you&#39;ll still see its preview, marked &quot;Not in this device&#39;s Photos&quot;.</p>
+
+<h3>Adding and viewing photos</h3>
+
+<ol>
+  <li>Open the locomotive, car, item or location and tap <strong>Edit</strong>.</li>
+  <li>Go to the <strong>Photos</strong> tab and add photos from your library.</li>
+  <li>Tap <strong>Save</strong>.</li>
+</ol>
+
+<p>Click any photo to see it full size, and use Back and Next to step through the set. Your main photo shows first on the tab and doesn&#39;t count toward the 10.</p>
+
+<h3>Make Main</h3>
+
+<p>Like one of the extras better than your main photo? Pick it and choose <strong>Make Main</strong>. The two swap places: the new one becomes the main photo on lists, cards and reports, and the old main photo moves to the Photos tab so you can switch back any time.</p>
+
+<p>You can do the same from the Basic tab: <strong>Change Photo → Pick from Photos Tab</strong>.</p>
+
+<h3>Inventory and your roster share</h3>
+
+<p>If you copied a loco or car from an Inventory item, or added it with Add from Photo, the two now share one set of photos. Add a photo on either side and it shows on both. Your box photo isn&#39;t lost, either. Make another photo the main one and the box photo moves to the Photos tab.</p>
+
+<h3>Locations too</h3>
+
+<p>Locations get the same Photos tab: a shot of the yard from each end, the industry&#39;s loading dock, the scenery you&#39;re proud of. The main photo is still the one that shows in the Locations list and prints on the location report. The extras live on the tab.</p>
+
+<h3>Counting your photos</h3>
+
+<p>Locomotives, Rolling Stock and Inventory have a <strong>Photos #</strong> column you can add to a custom view. Sort or filter by it to find the records that still need pictures.</p>
+
+<h3>Where it works</h3>
+
+<p>The Photos tab is in the iPad and Mac app. The browser version doesn&#39;t have it, because a browser can&#39;t reach your photo library.</p>
+  </div>
+
+  <p class="blog-post-back"><a href="index.html">&larr; All posts</a></p>
+</article>
+
+<footer class="site-footer">
+    <div class="footer-bottom">
+      &copy; 2026 Evans &amp; Associates PHR, LLC. All rights reserved.
+    </div>
+    <script src="../mrr-contact.js?v=20261127" defer></script>
+  </footer>
+
+</body>
+</html>
