@@ -1,5 +1,5 @@
 {
-  "generated_at" : "2026-12-18T13:50:21Z",
+  "generated_at" : "2026-12-18T13:51:04Z",
   "posts" : [
     {
       "app" : "Track Runner",
@@ -9,12 +9,13 @@
       "excerpt" : "One photo is rarely enough. You want the side view, the other side, the detail on the cab, the box it came in. Model Railroad Record Keeper now has a Photos tab on locomotives, cars, inventory items and locations, with room for up to 10 extra photos each, and they take up almost no space in the app.",
       "id" : 35,
       "important" : false,
-      "published_at" : "2026-12-18T13:50:21Z",
+      "published_at" : "2026-12-18T13:51:04Z",
       "slug" : "new-feature-10-photos-loco-car-item-location",
       "title" : "New Feature — Up to 10 Photos on Every Loco, Car, Item and Location",
-      "updated_at" : "2026-12-18T13:50:21Z",
+      "updated_at" : "2026-12-18T13:51:04Z",
       "url" : "https://evansassoc-phr.com/mrr-keeper/blog/new-feature-10-photos-loco-car-item-location.html",
-      "uuid" : "D1A63EEB-AAB1-405A-8768-4DC68A4BC0CC"
+      "uuid" : "D1A63EEB-AAB1-405A-8768-4DC68A4BC0CC",
+      "version" : "3.9"
     },
     {
       "app" : "Track Runner",
