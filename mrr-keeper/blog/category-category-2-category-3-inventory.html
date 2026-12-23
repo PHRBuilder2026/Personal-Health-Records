@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Category, Category 2 and Category 3: How to Organize Your Inventory — MRR Blog</title>
+  <meta name="description" content="Your inventory categories work like an outline, with each level indented under the one above it. A Category can have many Category 2 entries, and each Category 2 can have many Category 3 entries of its own.">
+  <meta property="og:title" content="Category, Category 2 and Category 3: How to Organize Your Inventory">
+  <meta property="og:description" content="Your inventory categories work like an outline, with each level indented under the one above it. A Category can have many Category 2 entries, and each Category 2 can have many Category 3 entries of its own.">
+  <meta property="og:type" content="article">
+  <meta property="article:published_time" content="2026-12-22">
+  <meta property="og:image" content="https://evansassoc-phr.com/mrr-keeper/images/tr-screen-01.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="../../style.css">
+<!-- Google Analytics 4 (FI-583) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-18QZHJX2EM"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  // Fred's own browsers don't count (FI-1253) — set on mrr-keeper/this-is-me.html.
+  try { if (localStorage.getItem('fweNoStats') === '1') window['ga-disable-G-18QZHJX2EM'] = true; } catch (e) {}
+  // Anonymous visitor ID (Builder Web Stats: Visitor Trails, 2026-12-04).
+  // A random number kept in this browser only — no name, email or account.
+  // Railroad site only: rides along on every page open and screen click.
+  window.fweVisitorId = function () {
+    try {
+      var v = localStorage.getItem('fweVid');
+      if (!v) {
+        v = (window.crypto && crypto.randomUUID) ? crypto.randomUUID().replace(/-/g, '').slice(0, 16)
+          : (Date.now().toString(16) + Math.random().toString(16).slice(2)).slice(0, 16);
+        localStorage.setItem('fweVid', v);
+      }
+      return v;
+    } catch (e) { return ''; }
+  };
+  var fweCfg = {};
+  if (location.pathname.indexOf('/mrr-keeper') === 0) {
+    try { var fweV = window.fweVisitorId(); if (fweV) { fweCfg.visitor_id = fweV; gtag('set', { visitor_id: fweV }); } } catch (e) {}
+  }
+  gtag('config', 'G-18QZHJX2EM', fweCfg);
+  // App Store button taps -> 'app_store_click' (Builder Web Stats, 2026-10-31).
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href*="apps.apple.com"]');
+    if (!a || typeof gtag !== 'function') return;
+    try { gtag('event', 'app_store_click', { link_url: a.href, link_domain: 'apps.apple.com', transport_type: 'beacon' }); } catch (err) {}
+  }, true);
+</script>
+  <link rel="stylesheet" href="../mrr.css?v=20261211">
+</head>
+<body>
+
+<nav class="site-nav">
+  <div class="nav-inner">
+    <a href="../index.html" class="nav-logo">
+      <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <rect width="32" height="32" rx="8" fill="#2E8B57"/>
+        <text x="16" y="21" font-size="11" font-weight="700" fill="white" text-anchor="middle" font-family="-apple-system, Helvetica, Arial, sans-serif">MRR</text>
+      </svg>
+      Model Railroad Record Keeper
+    </a>
+    <button class="nav-toggle" onclick="document.querySelector('.nav-links').classList.toggle('open')">&#9776;</button>
+    <ul class="nav-links">
+      <li><a href="../index.html">Home</a></li>
+      <li><a href="../features.html">Features</a></li>
+      <li><a href="../jmri.html">JMRI</a></li>
+      <li><a href="../videos/index.html">Videos</a></li>
+      <li><a href="index.html" class="active">Blog</a></li>
+      <li><a href="../support.html">Support</a></li>
+      <li><a href="../privacy.html">Privacy</a></li>
+      <li><a href="../support.html#contact" data-mrr-contact>Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<section class="mrr-banner">
+  <h1>Category, Category 2 and Category 3: How to Organize Your Inventory</h1>
+  <p>12/22/2026 &nbsp;·&nbsp; v3.7</p>
+</section>
+<article class="blog-post">
+
+
+
+  <div class="blog-post-body">
+<h2>Think of an outline</h2>
+
+<p>Your inventory categories work like an outline, with each level indented under the one above it. A Category can have many Category 2 entries, and each Category 2 can have many Category 3 entries of its own.</p>
+
+<p>Here&#39;s how some of your cars might look:</p>
+
+<figure class="blog-image" style="margin:1.4em 0;text-align:center;">
+  <img src="attachments/67AD157A-AE51-4DB1-89A9-5965C390B89F/img-1.png" loading="lazy" style="max-width:100%;height:auto;border-radius:8px;">
+</figure>
+
+<p>On an item, you work down the outline. Pick Rolling Stock, and Category 2 offers only car types. Pick Boxcar, and Category 3 offers only the railroads listed under Boxcar. Each car type keeps its own list of railroads, which is why BNSF is under both Boxcar and Caboose.</p>
+
+<p>Car Type and Railroad are titles you add yourself. The steps are below.</p>
+
+<p>You don&#39;t have to use all three. Stop at any level, or leave them all blank.</p>
+
+<h3>Add your own entries</h3>
+
+<p>The app comes with the common car types, each with BNSF to start you off. To add more, tap the <strong>+</strong> beside any of the three pulldowns. The new entry goes under whatever you&#39;ve picked above it. Add Santa Fe while Rolling Stock and Boxcar are picked, and it&#39;s listed under Boxcar. To use it for cabooses too, add it under Caboose.</p>
+
+<p>To rename or delete entries, go to Settings → Lookups → Inventory.</p>
+
+<h3>Give Category 2 and Category 3 their own titles</h3>
+
+<p>&quot;Category 2&quot; doesn&#39;t tell you much when you&#39;re looking at a boxcar. So you can give it a title that does. Each Category can have its own pair, such as:</p>
+
+<ul>
+  <li><strong>Rolling Stock:</strong> Category 2 is titled <strong>Car Type</strong>, and Category 3 is titled <strong>Railroad</strong>.</li>
+  <li><strong>Locomotive:</strong> Category 2 is titled <strong>Model</strong>, and Category 3 is titled <strong>Railroad</strong>.</li>
+</ul>
+
+<p>Now a boxcar shows Car Type: Boxcar and Railroad: Santa Fe. A locomotive shows Model: GP38-2 and Railroad: Santa Fe.</p>
+
+<p>To set the titles:</p>
+
+<ol>
+  <li>Go to Settings → Lookups → Inventory and open <strong>Category 2</strong>.</li>
+  <li>In <strong>Main Category</strong>, pick Rolling Stock.</li>
+  <li>In <strong>Cat 2 Name</strong>, type Car Type.</li>
+  <li>Open <strong>Category 3</strong>, pick Rolling Stock again, and type Railroad in <strong>Cat 3 Name</strong>.</li>
+</ol>
+
+<p>A title changes only the label. Your entries and items stay the same. Leave it blank to go back to the standard name.</p>
+
+<h3>What you get for it</h3>
+
+<ul>
+  <li><strong>Find things faster.</strong> Filter Inventory to just your boxcars.</li>
+  <li><strong>See the totals.</strong> The Pivot can show how many cabooses you own and what they&#39;re worth.</li>
+  <li><strong>Copy to your rosters.</strong> Copy a car or locomotive from Inventory, and its Category 2 becomes the car type or model. Its Category 3 becomes the railroad.</li>
+</ul>
+  </div>
+
+  <p class="blog-post-back"><a href="index.html">&larr; All posts</a></p>
+</article>
+
+<footer class="site-footer">
+    <div class="footer-bottom">
+      &copy; 2026 Evans &amp; Associates PHR, LLC. All rights reserved.
+    </div>
+    <script src="../mrr-contact.js?v=20261127" defer></script>
+  </footer>
+
+</body>
+</html>
