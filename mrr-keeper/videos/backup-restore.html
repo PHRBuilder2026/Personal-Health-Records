@@ -44,7 +44,7 @@
     try { gtag('event', 'app_store_click', { link_url: a.href, link_domain: 'apps.apple.com', transport_type: 'beacon' }); } catch (err) {}
   }, true);
 </script>
-  <link rel="stylesheet" href="../mrr.css">
+  <link rel="stylesheet" href="../mrr.css?v=20261225">
 </head>
 <body>
 
@@ -75,7 +75,10 @@
   <section class="mrr-banner">
     <h1>Backup and Restore</h1>
     <p>How-to video</p>
-    <a class="mrr-buy" href="https://apps.apple.com/app/id6781682822"><img src="../images/app-store-badge.svg" alt="Download on the App Store" width="132" height="44"></a>
+    <div class="mrr-stores">
+      <a href="https://apps.apple.com/app/id6781682822"><span>iPad and Mac</span><img src="../images/app-store-badge.svg" alt="Download on the App Store" width="132" height="44"></a>
+      <a href="https://apps.microsoft.com/detail/9N0T1K7XRW5P"><span>Windows</span><img src="https://get.microsoft.com/images/en-us%20dark.svg" alt="Download from the Microsoft Store" width="161" height="44"></a>
+    </div>
   </section>
 
 <main class="video-page">

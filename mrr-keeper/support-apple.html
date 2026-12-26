@@ -48,7 +48,7 @@
       try { gtag('event', 'app_store_click', { link_url: a.href, link_domain: 'apps.apple.com', transport_type: 'beacon' }); } catch (err) {}
     }, true);
   </script>
-  <link rel="stylesheet" href="mrr.css">
+  <link rel="stylesheet" href="mrr.css?v=20261225">
 </head>
 <body>
 
@@ -80,7 +80,10 @@
   <section class="mrr-banner">
     <h1>Support</h1>
     <p>Help and answers for the App Store version, on iPad and Mac.</p>
-    <a class="mrr-buy" href="https://apps.apple.com/app/id6781682822"><img src="images/app-store-badge.svg" alt="Download on the App Store" width="132" height="44"></a>
+    <div class="mrr-stores">
+      <a href="https://apps.apple.com/app/id6781682822"><span>iPad and Mac</span><img src="images/app-store-badge.svg" alt="Download on the App Store" width="132" height="44"></a>
+      <a href="https://apps.microsoft.com/detail/9N0T1K7XRW5P"><span>Windows</span><img src="https://get.microsoft.com/images/en-us%20dark.svg" alt="Download from the Microsoft Store" width="161" height="44"></a>
+    </div>
   </section>
 
   <!-- Which version -->
@@ -118,10 +121,13 @@
     <p>Everything is stored locally on your device. The app has no account, uploads nothing to a server, and works fully offline. Your railroad stays on your device.</p>
 
     <h3>How do I back up my data?</h3>
-    <p>Go to <strong>Settings &rarr; Backup</strong> and choose <strong>Export Backup</strong>. The app writes a single backup file that you can save to the Files app, iCloud Drive, or anywhere you like. We recommend backing up regularly, especially before changing devices.</p>
+    <p>Go to <strong>Settings &rarr; Backup/Restore</strong>. The first time, tap <strong>Backup Location 1</strong> and pick a folder on your device, in iCloud Drive or on a thumb drive. Then choose <strong>Backup All Files To</strong>. The app saves a complete, dated copy of everything, including your manual PDFs.</p>
+    <p>You can set a second location too. We suggest keeping one of them off the device, so your records are safe if it's lost or broken. Back up regularly, and always before changing devices.</p>
 
     <h3>How do I move my data to a new device?</h3>
-    <p>Install the app on the new device, then go to <strong>Settings &rarr; Backup &rarr; Import Backup</strong> and choose your backup file. You'll see a summary of what's in the file and can choose to replace everything or merge it with what's already there.</p>
+    <p>Make a backup on your old device, in a place the new one can reach, such as iCloud Drive or a thumb drive. Install the app on the new device, go to <strong>Settings &rarr; Backup/Restore</strong>, choose <strong>Restore from Backup</strong> and pick that backup folder.</p>
+    <p>You'll see what's in the backup compared with what's on the device before you agree. Restore <strong>replaces everything</strong> in the app on that device. It doesn't combine the two. To finish, fully close the app and open it again.</p>
+    <p>This also works for moving your railroad between an iPad and a Mac. The two don't sync on their own.</p>
 
     <h3>Do I need an account or internet connection?</h3>
     <p>No. There's no sign-up and no login, and the app works without an internet connection. The only feature that uses the web is the optional Reference browser, which you use to find and save links for your models.</p>

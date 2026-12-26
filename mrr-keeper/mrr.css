@@ -93,11 +93,28 @@
 @media (max-width: 700px) {
   .mrr-banner .mrr-buy { position: static; display: inline-block; margin-top: 12px; }
 }
+/* Both store badges, right side of the banner (Fred, 2026-12-25, FI-1424):
+   "iPad and Mac" over Apple's badge, "Windows" over Microsoft's. The title
+   centers in the room that's left. On narrow screens they drop under the
+   subtitle. Microsoft's art loads from its own badge address; don't recolor
+   or edit either one. .mrr-buy above is the older single badge. */
+.mrr-stores { display: flex; gap: 14px; }
+.mrr-stores a { display: block; text-align: center; text-decoration: none; line-height: 1; }
+.mrr-stores span { display: block; font-size: 1.05rem; font-weight: 700; color: #1A3C2A; margin-bottom: 6px; }
+.mrr-stores img { display: block; height: 44px; width: auto; }
+.mrr-stores a:hover { opacity: .85; }
+.mrr-banner .mrr-stores { position: absolute; right: 24px; top: 50%; transform: translateY(-50%); }
+
 /* Side padding keeps the centered title clear of the App Store badge.
    The app icon moved up to the top bar 2026-11-25. */
 .mrr-banner { position: relative; padding-left: 170px; padding-right: 170px; }
 @media (max-width: 700px) {
   .mrr-banner { padding-left: 24px; padding-right: 24px; }
+}
+.mrr-banner:has(.mrr-stores) { padding: 14px 360px 14px 24px; min-height: 104px; }
+@media (max-width: 900px) {
+  .mrr-banner:has(.mrr-stores) { padding: 12px 24px 16px; }
+  .mrr-banner .mrr-stores { position: static; transform: none; justify-content: center; margin-top: 12px; }
 }
 @media (max-width: 600px) {
   .mrr-banner h1 { font-size: 1.75rem; }
