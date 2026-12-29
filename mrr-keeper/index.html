@@ -62,6 +62,9 @@
     .mrr-store .big { font-size:1.05rem; line-height:1.1; }
     .mrr-store.mrr-soon { background:#4a4a4a; cursor:default; }
     .mrr-sub { color:#1b241f; font-size:.9rem; margin-top:12px; }
+    /* Price line in the banner (FI-1380, 2026-12-29). Fred kept the store badges on the right. */
+    .mrr-banner p { text-wrap:balance; }
+    .mrr-banner p.mrr-price { color:#111; font-weight:700; }
     @media (max-width:640px){ .mrr-hero { text-align:center; } .mrr-hero img.icon { width:100px; height:100px; } }
   </style>
   <link rel="stylesheet" href="mrr.css?v=20261225">
@@ -95,7 +98,8 @@
   <!-- Page banner (site standard — mrr.css): store badges on the right -->
   <section class="mrr-banner">
     <h1>Model Railroad Record Keeper</h1>
-    <p>Organize your entire model railroad on iPad, Mac and Windows.</p>
+    <p>For model railroaders who want their roster, operations and collection in one place.</p>
+    <p class="mrr-price">$9.99 for iPad and Mac. $9.99 for Windows. Buy it once: no subscription, no account.</p>
     <div class="mrr-stores">
       <a href="https://apps.apple.com/app/id6781682822"><span>iPad and Mac</span><img src="images/app-store-badge.svg" alt="Download on the App Store" width="132" height="44"></a>
       <a href="https://apps.microsoft.com/detail/9N0T1K7XRW5P"><span>Windows</span><img src="https://get.microsoft.com/images/en-us%20dark.svg" alt="Download from the Microsoft Store" width="161" height="44"></a>
