@@ -86,9 +86,8 @@
     .fx-pop li{position:relative;padding:5px 0 5px 28px;color:#1b241f;line-height:1.45}
     .fx-pop li::before{content:"\2713";position:absolute;left:0;top:5px;color:#2E8B57;font-weight:800}
     .fx-x{position:absolute;top:10px;right:10px;width:36px;height:36px;border-radius:50%;border:0;background:#fff;color:#1A3C2A;font-size:20px;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.15)}
-    .fx-bar{display:flex;align-items:center;justify-content:center;gap:14px;margin-top:18px}
+    .fx-bar{display:flex;align-items:center;justify-content:center;gap:28px;margin-top:18px}
     .fx-nv{width:42px;height:42px;border-radius:50%;border:0;background:#2E8B57;color:#fff;font-size:20px;cursor:pointer}
-    .fx-cnt{color:#1b241f;font-weight:600;font-variant-numeric:tabular-nums;min-width:70px;text-align:center}
   </style>
   <link rel="stylesheet" href="mrr.css?v=20261225">
 </head>
@@ -190,7 +189,7 @@
       <details class="fx-group">
         <summary>Layout Signs <span class="fx-n">(3)</span><a class="fx-video fx-video-head" href="videos/signs.html" aria-label="Watch the Signs video"><svg class="fx-cam" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3 6h11a2 2 0 0 1 2 2v2l5-3v10l-5-3v2a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2z"/></svg>Signs</a></summary>
         <ul class="fx-list">
-          <li class="fx-item"><span class="fx-t"><strong>Five kinds of sign</strong> — Station signs, industry placards, track tags, fascia cards and directional signs.</span></li>
+          <li class="fx-item"><span class="fx-t"><strong>Five kinds of sign</strong> — Station signs, industry placards, track tags, fascia cards and directional signs.</span><button class="fx-see" type="button" data-slide="62" aria-label="See Five kinds of sign">See it</button></li>
           <li class="fx-item"><span class="fx-t"><strong>Design your own</strong> — Size, font, border and white-on-black, with a live preview.</span><button class="fx-see" type="button" data-slide="62" aria-label="See Design your own">See it</button></li>
           <li class="fx-item"><span class="fx-t"><strong>Print in a batch</strong> — Pick the locations and copies, and finish a part-used sheet.</span></li>
         </ul>
@@ -253,7 +252,7 @@
         <div class="fx-img"><img id="fx-img" alt=""></div>
         <div><h3 id="fx-h"></h3><p class="fx-intro" id="fx-i"></p><ul id="fx-b"></ul></div>
       </div>
-      <div class="fx-bar"><button class="fx-nv" id="fx-pv" aria-label="Previous">&#8249;</button><span class="fx-cnt" id="fx-cnt"></span><button class="fx-nv" id="fx-nx" aria-label="Next">&#8250;</button></div>
+      <div class="fx-bar"><button class="fx-nv" id="fx-pv" aria-label="Previous">&#8249;</button><button class="fx-nv" id="fx-nx" aria-label="Next">&#8250;</button></div>
     </div>
   </div>
 
@@ -275,8 +274,7 @@
       var im=document.getElementById('fx-img'); im.src=s.img; im.alt=s.heading;
       document.getElementById('fx-h').textContent=s.heading;
       document.getElementById('fx-i').textContent=s.intro;
-      document.getElementById('fx-b').innerHTML=s.bullets.map(function(x){return '<li>'+x+'</li>';}).join('');
-      document.getElementById('fx-cnt').textContent=(cur+1)+' / '+S.length; }
+      document.getElementById('fx-b').innerHTML=s.bullets.map(function(x){return '<li>'+x+'</li>';}).join(''); }
     function open(k,btn){ cur=k; back=btn; show(); ov.hidden=false; document.getElementById('fx-x').focus();
       if (typeof gtag==='function') { try { gtag('event','tr_feature_see_it',{screen_id:S[k].sid,screen_name:S[k].sname,visitor_id:(window.fweVisitorId?window.fweVisitorId():'')}); } catch(e){} } }
     function close(){ ov.hidden=true; if(back) back.focus(); }

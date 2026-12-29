@@ -205,7 +205,6 @@
     var pick = document.getElementById('video-sort');
     var count = document.getElementById('video-count');
     var rows = Array.prototype.slice.call(list.querySelectorAll('.video-row'));
-    var months = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
     var KEY = 'mrrVideosWatched';
     var watched = {};
     try { watched = JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch (e) { watched = {}; }
@@ -218,7 +217,7 @@
       var d = (r.getAttribute('data-date') || '').split('-');
       if (d.length === 3) {
         r.querySelector('.video-row-date').textContent =
-          months[parseInt(d[1], 10) - 1] + ' ' + parseInt(d[2], 10) + ', ' + d[0];
+          d[1] + '/' + d[2] + '/' + d[0]; // same style as the Blog (FI-1382)
       }
       var key = r.getAttribute('href');
       var title = r.querySelector('.video-row-title').firstChild.textContent.trim();
