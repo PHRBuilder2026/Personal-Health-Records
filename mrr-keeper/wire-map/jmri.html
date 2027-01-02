@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Using It with JMRI: Model Railroad Wire Map</title>
+  <meta name="description" content="How Model Railroad Wire Map reads sensors, turnouts and lights from your JMRI layout file, which setups it works with, and how to get started.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Model Railroad Wire Map">
+  <meta property="og:title" content="Using It with JMRI: Model Railroad Wire Map">
+  <meta property="og:description" content="How Model Railroad Wire Map reads sensors, turnouts and lights from your JMRI layout file, which setups it works with, and how to get started.">
+  <meta property="og:url" content="https://evansassoc-phr.com/mrr-keeper/wire-map/jmri.html">
+  <meta property="og:image" content="https://evansassoc-phr.com/mrr-keeper/wire-map/images/diagram.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="../../style.css">
+  <!-- Google Analytics 4 (FI-583) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-18QZHJX2EM"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    // Fred's own browsers don't count (FI-1253) — set on mrr-keeper/this-is-me.html.
+    try { if (localStorage.getItem('fweNoStats') === '1') window['ga-disable-G-18QZHJX2EM'] = true; } catch (e) {}
+    // Anonymous visitor ID (Builder Web Stats: Visitor Trails, 2026-12-04).
+    // A random number kept in this browser only — no name, email or account.
+    // Railroad site only: rides along on every page open and screen click.
+    window.fweVisitorId = function () {
+      try {
+        var v = localStorage.getItem('fweVid');
+        if (!v) {
+          v = (window.crypto && crypto.randomUUID) ? crypto.randomUUID().replace(/-/g, '').slice(0, 16)
+            : (Date.now().toString(16) + Math.random().toString(16).slice(2)).slice(0, 16);
+          localStorage.setItem('fweVid', v);
+        }
+        return v;
+      } catch (e) { return ''; }
+    };
+    var fweCfg = {};
+    if (location.pathname.indexOf('/mrr-keeper') === 0) {
+      try { var fweV = window.fweVisitorId(); if (fweV) { fweCfg.visitor_id = fweV; gtag('set', { visitor_id: fweV }); } } catch (e) {}
+    }
+    gtag('config', 'G-18QZHJX2EM', fweCfg);
+    // App Store button taps -> 'app_store_click' (Builder Web Stats, 2026-10-31).
+    document.addEventListener('click', function (e) {
+      var a = e.target.closest && e.target.closest('a[href*="apps.apple.com"]');
+      if (!a || typeof gtag !== 'function') return;
+      try { gtag('event', 'app_store_click', { link_url: a.href, link_domain: 'apps.apple.com', transport_type: 'beacon' }); } catch (err) {}
+    }, true);
+  </script>
+  <link rel="stylesheet" href="../mrr.css?v=20261225">
+  <link rel="stylesheet" href="wire.css?v=20261230">
+</head>
+<body>
+
+  <nav class="site-nav">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">Model Railroad Wire Map</a>
+      <button class="nav-toggle" aria-label="Menu" onclick="document.querySelector('.nav-links').classList.toggle('open')">&#9776;</button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="features.html">Features</a></li>
+        <li><a href="jmri.html" class="active">Using It with JMRI</a></li>
+        <li><a href="../support.html">Support</a></li>
+        <li><a href="../privacy.html">Privacy</a></li>
+        <li><a href="../support.html#contact" data-mrr-contact>Contact</a></li>
+        <li><a href="../index.html">Record Keeper</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <section class="mrr-banner">
+    <h1>Using It with JMRI</h1>
+    <p>It reads your layout file and never changes it.</p>
+  </section>
+
+  <section class="content-section">
+    <h2>What comes over</h2>
+    <p>If JMRI knows which Arduino pin something is on, Wire Map can read it: the name, the pin number, and whether it's a sensor, turnout or light. You add what JMRI doesn't keep, such as the wire's color and whether you've checked it.</p>
+    <p><strong>JMRI is never changed.</strong> The app only reads the layout file you pick.</p>
+  </section>
+
+  <section class="content-section">
+    <h2>Will it work with my setup?</h2>
+    <table class="wm-table">
+      <thead><tr><th>How your Arduino is connected</th><th>What happens</th></tr></thead>
+      <tbody>
+        <tr><td><strong>DCC-EX</strong></td><td>Names and pins come over by themselves.</td></tr>
+        <tr><td><strong>Another way, such as C/MRI</strong></td><td>JMRI's file doesn't list the pins, so you type them in. Everything else works the same.</td></tr>
+        <tr><td><strong>No JMRI at all</strong></td><td>Type your wires in. Everything else works the same.</td></tr>
+      </tbody>
+    </table>
+    <p>Turnouts you throw by DCC address aren't wired to the Arduino, so they don't come over. Wires on pin expanders and servo boards come over with the Arduino they're plugged into.</p>
+    <p>If you have several Arduinos, each needs its own connection in JMRI for the app to tell them apart. The exception is a Mega, Uno or Nano that runs DCC-EX's EX-IOExpander and is wired to your main Arduino. Its wires come over with the main one. Just add it to that Arduino as an add-on board.</p>
+  </section>
+
+  <section class="content-section">
+    <h2>Getting started</h2>
+    <ol class="wm-steps">
+      <li><strong>Store your layout in JMRI</strong>In PanelPro, choose File &gt; Store ALL table content and panels. The app sees only what you've stored.</li>
+      <li><strong>Find the file</strong>In JMRI, open Preferences and click File Locations. Your layout file is in the User Files Location. Its name ends in .xml. Skip the backupPanels folder, since those are old copies. Using an iPad? Copy the file to iCloud Drive or a thumb drive, or AirDrop it from a Mac.</li>
+      <li><strong>Read it</strong>On a Mac, choose File &gt; Read JMRI in Wire Map. On an iPad, go to the Arduinos screen, tap the &bull;&bull;&bull; button, then Read JMRI. Then pick that file.</li>
+      <li><strong>Name your Arduino</strong>JMRI doesn't say which type it is, so the app guesses. Check the type and any add-on boards, then save. Your diagram opens.</li>
+    </ol>
+    <p>Using both? Read the file on just one. The wires show up on the other by themselves when both are signed in to the same iCloud account.</p>
+  </section>
+
+  <section class="content-section">
+    <h2>When something changes in JMRI</h2>
+    <p>Store it in JMRI, then choose File &gt; Read JMRI Again. On an iPad, put the new file in the same place, then tap &bull;&bull;&bull; and Read JMRI Again. You get a list of what's new, renamed or gone. Click or tap a line to see that wire.</p>
+    <ul class="wm-list">
+      <li>Your own colors, notes and check marks stay put.</li>
+      <li>A name you changed in Wire Map is kept.</li>
+      <li>If you added a wire or an Arduino by hand and JMRI has it later, the two are joined, so you don't get doubles.</li>
+      <li>A wire that's gone from JMRI, or has lost its pin there, is marked, not removed. You decide.</li>
+    </ul>
+  </section>
+
+  <section class="content-section">
+    <h2>If something's missing</h2>
+    <p>Open Settings and choose JMRI File. It shows which file you're reading and the folder it's in, so you can tell your real layout file from an old copy with the same name. It also lists any sensors that JMRI has without a pin number, since those can't be drawn.</p>
+  </section>
+
+  <footer class="site-footer">
+    <div class="footer-bottom">
+      &copy; 2026 Evans &amp; Associates PHR, LLC. All rights reserved.<br>
+      Model Railroad Wire Map is an independent app. It is not made or endorsed by JMRI, Arduino or DCC-EX. Those names belong to their owners.
+    </div>
+    <script src="../mrr-contact.js?v=20261127" defer></script>
+  </footer>
+
+</body>
+</html>

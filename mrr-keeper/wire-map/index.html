@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Model Railroad Wire Map: what's wired to every Arduino pin</title>
+  <meta name="description" content="An iPad and Mac app that shows what's wired to every pin of every Arduino on your model railroad. Read the names from JMRI or type them in, then print it for under the layout.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Model Railroad Wire Map">
+  <meta property="og:title" content="Model Railroad Wire Map: what's wired to every Arduino pin">
+  <meta property="og:description" content="An iPad and Mac app that shows what's wired to every pin of every Arduino on your model railroad. Read the names from JMRI or type them in, then print it for under the layout.">
+  <meta property="og:url" content="https://evansassoc-phr.com/mrr-keeper/wire-map/">
+  <meta property="og:image" content="https://evansassoc-phr.com/mrr-keeper/wire-map/images/diagram.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="../../style.css">
+  <!-- Google Analytics 4 (FI-583) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-18QZHJX2EM"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    // Fred's own browsers don't count (FI-1253) — set on mrr-keeper/this-is-me.html.
+    try { if (localStorage.getItem('fweNoStats') === '1') window['ga-disable-G-18QZHJX2EM'] = true; } catch (e) {}
+    // Anonymous visitor ID (Builder Web Stats: Visitor Trails, 2026-12-04).
+    // A random number kept in this browser only — no name, email or account.
+    // Railroad site only: rides along on every page open and screen click.
+    window.fweVisitorId = function () {
+      try {
+        var v = localStorage.getItem('fweVid');
+        if (!v) {
+          v = (window.crypto && crypto.randomUUID) ? crypto.randomUUID().replace(/-/g, '').slice(0, 16)
+            : (Date.now().toString(16) + Math.random().toString(16).slice(2)).slice(0, 16);
+          localStorage.setItem('fweVid', v);
+        }
+        return v;
+      } catch (e) { return ''; }
+    };
+    var fweCfg = {};
+    if (location.pathname.indexOf('/mrr-keeper') === 0) {
+      try { var fweV = window.fweVisitorId(); if (fweV) { fweCfg.visitor_id = fweV; gtag('set', { visitor_id: fweV }); } } catch (e) {}
+    }
+    gtag('config', 'G-18QZHJX2EM', fweCfg);
+    // App Store button taps -> 'app_store_click' (Builder Web Stats, 2026-10-31).
+    document.addEventListener('click', function (e) {
+      var a = e.target.closest && e.target.closest('a[href*="apps.apple.com"]');
+      if (!a || typeof gtag !== 'function') return;
+      try { gtag('event', 'app_store_click', { link_url: a.href, link_domain: 'apps.apple.com', transport_type: 'beacon' }); } catch (err) {}
+    }, true);
+  </script>
+  <link rel="stylesheet" href="../mrr.css?v=20261225">
+  <link rel="stylesheet" href="wire.css?v=20261230">
+</head>
+<body>
+
+  <nav class="site-nav">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">Model Railroad Wire Map</a>
+      <button class="nav-toggle" aria-label="Menu" onclick="document.querySelector('.nav-links').classList.toggle('open')">&#9776;</button>
+      <ul class="nav-links">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="features.html">Features</a></li>
+        <li><a href="jmri.html">Using It with JMRI</a></li>
+        <li><a href="../support.html">Support</a></li>
+        <li><a href="../privacy.html">Privacy</a></li>
+        <li><a href="../support.html#contact" data-mrr-contact>Contact</a></li>
+        <li><a href="../index.html">Record Keeper</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <section class="mrr-banner">
+    <h1>Model Railroad Wire Map</h1>
+    <p>See what's wired to every pin of every Arduino on your layout.</p>
+    <p class="wm-need">For iPad and Mac.</p>
+    <!-- WHEN IT'S APPROVED: replace this line with the App Store badge and Wire Map's own link. -->
+    <span class="wm-soon">Coming soon to the App Store</span>
+  </section>
+
+  <section class="wm-wide wm-hero">
+    <h2>Which wire goes to pin 34?</h2>
+    <p>Six months after you wired it, nobody knows. Wire Map does. It shows what's connected to every pin of every Arduino on your layout, so you're not under the benchwork with a flashlight, guessing.</p>
+    <img class="wm-shot" src="images/diagram.jpg" width="1600" height="1000" alt="The wiring diagram for an Arduino Mega: pin numbers down the middle, with a named box for the wire on each pin">
+  </section>
+
+  <section class="wm-wide">
+    <div class="wm-three">
+      <div>
+        <h3>Start from JMRI</h3>
+        <p>Running DCC-EX with JMRI? Pick your layout file, and the names and pin numbers come over by themselves. The app only reads the file. It never changes JMRI.</p>
+        <p><a href="jmri.html">Using it with JMRI &rarr;</a></p>
+      </div>
+      <div>
+        <h3>Or type it in</h3>
+        <p>You don't need JMRI. Add an Arduino, pick a pin, and say what's on it. It works for a Mega, Due, Uno, Leonardo, Nano, Micro, ESP32 or EX-CSB1, or any other board whose pins you type in.</p>
+      </div>
+      <div>
+        <h3>Take it under the layout</h3>
+        <p>Bring the iPad with you, and look up or change a wire right where it is, even with no WiFi. Or print a wire list to tick off by hand, labels that wrap around the wires, or the diagram itself, sized to put up next to the Arduino.</p>
+        <p><a href="features.html">See all the features &rarr;</a></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="wm-wide">
+    <h2>One set of records, on your iPad and your Mac</h2>
+    <p>Name a wire on the iPad under the layout, and it's on the Mac when you get back to your desk. Your wiring stays in step through your own iCloud, by itself. No WiFi down there? Keep working, and it catches up later. You don't need both. The app does the whole job on an iPad or a Mac alone.</p>
+  </section>
+
+  <section class="wm-wide">
+    <h2>It's for you if</h2>
+    <ul class="wm-list">
+      <li>You have an Arduino on your layout running sensors, lights, turnouts or signals.</li>
+      <li>You used the same color wire for all of it, and now you wish you hadn't.</li>
+      <li>You have wires you can't identify, and you'd like to work through them one at a time.</li>
+      <li>Someone else may have to fix your layout someday.</li>
+    </ul>
+  </section>
+
+  <section class="wm-wide">
+    <h2>What you need</h2>
+    <p>An iPad with iPadOS 18 or later, or a Mac with macOS 15 or later. JMRI is optional, and so is an internet connection. To keep an iPad and a Mac in step, sign in to the same iCloud account on both.</p>
+    <h2 style="margin-top:28px">Your wiring stays yours</h2>
+    <p>There's no account to create, and your records are never sent to us. They're saved on your device and, if you use iCloud, in your own private iCloud storage, where we can't see them. You can turn syncing off. Backups go where you choose. See the <a href="../privacy.html">Privacy Policy</a>.</p>
+    <h2 style="margin-top:28px">From the maker of Record Keeper</h2>
+    <p>Wire Map does one job: the wires. For your locomotives, cars, inventory and operating sessions, see <a href="../index.html">Model Railroad Record Keeper</a>.</p>
+  </section>
+
+  <footer class="site-footer">
+    <div class="footer-bottom">
+      &copy; 2026 Evans &amp; Associates PHR, LLC. All rights reserved.<br>
+      Model Railroad Wire Map is an independent app. It is not made or endorsed by JMRI, Arduino or DCC-EX. Those names belong to their owners.
+    </div>
+    <script src="../mrr-contact.js?v=20261127" defer></script>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Features: Model Railroad Wire Map</title>
+  <meta name="description" content="Wiring diagrams in the wire's own color, a wire list you can search, printed wire labels, and more, for the Arduinos on your model railroad.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Model Railroad Wire Map">
+  <meta property="og:title" content="Features: Model Railroad Wire Map">
+  <meta property="og:description" content="Wiring diagrams in the wire's own color, a wire list you can search, printed wire labels, and more, for the Arduinos on your model railroad.">
+  <meta property="og:url" content="https://evansassoc-phr.com/mrr-keeper/wire-map/features.html">
+  <meta property="og:image" content="https://evansassoc-phr.com/mrr-keeper/wire-map/images/diagram.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="../../style.css">
+  <!-- Google Analytics 4 (FI-583) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-18QZHJX2EM"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    // Fred's own browsers don't count (FI-1253) — set on mrr-keeper/this-is-me.html.
+    try { if (localStorage.getItem('fweNoStats') === '1') window['ga-disable-G-18QZHJX2EM'] = true; } catch (e) {}
+    // Anonymous visitor ID (Builder Web Stats: Visitor Trails, 2026-12-04).
+    // A random number kept in this browser only — no name, email or account.
+    // Railroad site only: rides along on every page open and screen click.
+    window.fweVisitorId = function () {
+      try {
+        var v = localStorage.getItem('fweVid');
+        if (!v) {
+          v = (window.crypto && crypto.randomUUID) ? crypto.randomUUID().replace(/-/g, '').slice(0, 16)
+            : (Date.now().toString(16) + Math.random().toString(16).slice(2)).slice(0, 16);
+          localStorage.setItem('fweVid', v);
+        }
+        return v;
+      } catch (e) { return ''; }
+    };
+    var fweCfg = {};
+    if (location.pathname.indexOf('/mrr-keeper') === 0) {
+      try { var fweV = window.fweVisitorId(); if (fweV) { fweCfg.visitor_id = fweV; gtag('set', { visitor_id: fweV }); } } catch (e) {}
+    }
+    gtag('config', 'G-18QZHJX2EM', fweCfg);
+    // App Store button taps -> 'app_store_click' (Builder Web Stats, 2026-10-31).
+    document.addEventListener('click', function (e) {
+      var a = e.target.closest && e.target.closest('a[href*="apps.apple.com"]');
+      if (!a || typeof gtag !== 'function') return;
+      try { gtag('event', 'app_store_click', { link_url: a.href, link_domain: 'apps.apple.com', transport_type: 'beacon' }); } catch (err) {}
+    }, true);
+  </script>
+  <link rel="stylesheet" href="../mrr.css?v=20261225">
+  <link rel="stylesheet" href="wire.css?v=20261230">
+</head>
+<body>
+
+  <nav class="site-nav">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">Model Railroad Wire Map</a>
+      <button class="nav-toggle" aria-label="Menu" onclick="document.querySelector('.nav-links').classList.toggle('open')">&#9776;</button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="features.html" class="active">Features</a></li>
+        <li><a href="jmri.html">Using It with JMRI</a></li>
+        <li><a href="../support.html">Support</a></li>
+        <li><a href="../privacy.html">Privacy</a></li>
+        <li><a href="../support.html#contact" data-mrr-contact>Contact</a></li>
+        <li><a href="../index.html">Record Keeper</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <section class="mrr-banner">
+    <h1>Features</h1>
+    <p>From the pin to the wire to the label on it.</p>
+  </section>
+
+  <div class="wm-wide">
+    <section class="wm-row">
+      <div><img class="wm-shot" src="images/diagram.jpg" width="1600" height="1000" alt="Wiring diagram of a Mega's end pins"></div>
+      <div class="wm-copy">
+        <h2>See the whole board</h2>
+        <p>Each Arduino gets its own diagram, with the pin numbers down the middle and a box for what's on each pin. The box is filled with the wire's own color, so it looks like what you see on the layout.</p>
+        <ul>
+          <li>A dashed box is a wire you haven't identified yet.</li>
+          <li>Flip the diagram to match how your board is mounted.</li>
+          <li>On a Mac, it grows and shrinks with the window.</li>
+        </ul>
+      </div>
+    </section>
+    <section class="wm-row">
+      <div><div class="wm-art"><svg viewBox="0 0 800 500" role="img" aria-label="Drawing of a Mac and an iPad showing the same wiring diagram, with arrows going both ways between them" font-family="-apple-system, Helvetica, Arial, sans-serif">
+        <rect x="40" y="110" width="400" height="250" rx="14" fill="#fff" stroke="#000" stroke-width="3"/><path d="M20 372 H460 L440 392 H40 Z" fill="#cfd8d2" stroke="#000" stroke-width="2"/>
+        <rect x="570" y="95" width="200" height="300" rx="20" fill="#fff" stroke="#000" stroke-width="3"/>
+        <g stroke="#000" stroke-width="2"><rect x="212" y="130" width="56" height="210" fill="#0f2419"/><rect x="60" y="145" width="140" height="36" rx="6" fill="#FFD60A"/><rect x="60" y="195" width="140" height="36" rx="6" fill="#1C5FD0"/><rect x="60" y="245" width="140" height="36" rx="6" fill="#D3222A"/><rect x="280" y="145" width="140" height="36" rx="6" fill="#1F9D45"/><rect x="280" y="195" width="140" height="36" rx="6" fill="#F57F17"/><rect x="280" y="245" width="140" height="36" rx="6" fill="#FFD60A"/>
+        <rect x="654" y="120" width="32" height="250" fill="#0f2419"/><rect x="584" y="140" width="62" height="36" rx="6" fill="#FFD60A"/><rect x="584" y="195" width="62" height="36" rx="6" fill="#1C5FD0"/><rect x="584" y="250" width="62" height="36" rx="6" fill="#D3222A"/><rect x="694" y="140" width="62" height="36" rx="6" fill="#1F9D45"/><rect x="694" y="195" width="62" height="36" rx="6" fill="#F57F17"/><rect x="694" y="250" width="62" height="36" rx="6" fill="#FFD60A"/></g>
+        <g stroke="#fff" stroke-width="8" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M472 220 H538 M522 204 L538 220 L522 236"/><path d="M538 275 H472 M488 259 L472 275 L488 291"/></g>
+        <g fill="#fff" font-size="30" font-weight="700" text-anchor="middle"><text x="240" y="440">Mac</text><text x="670" y="440">iPad</text></g>
+      </svg></div></div>
+      <div class="wm-copy">
+        <h2>On your iPad and your Mac</h2>
+        <p>Use the iPad under the layout and the Mac at your desk. Your wiring stays in step through your own iCloud, by itself.</p>
+        <ul>
+          <li>No WiFi under the layout? Keep working. Your changes sync when you're back on it.</li>
+          <li>If you change the same thing on both, the newest is used, and the app lists what it replaced.</li>
+          <li>You don't need both. The app does the whole job on an iPad or a Mac alone.</li>
+          <li>Don't want syncing? Turn it off in Settings.</li>
+        </ul>
+      </div>
+    </section>
+    <section class="wm-row">
+      <div><img class="wm-shot" src="images/wire-details.jpg" width="1600" height="1000" alt="The details of one wire, open under its box on the diagram" loading="lazy"></div>
+      <div class="wm-copy">
+        <h2>Keep what nobody writes down</h2>
+        <p>Click or tap a box to record the wire's name, its color, your notes, and what it is: a sensor, light, turnout, signal or something else.</p>
+        <p>Tick Checked once you've traced a wire and it's right. The top line always shows how many you've checked and how many you still have to find.</p>
+      </div>
+    </section>
+    <section class="wm-row">
+      <div><img class="wm-shot" src="images/printed-list.jpg" width="1600" height="1000" alt="The printed Wire List, with a box to tick, the pin, name and color of each wire, and a line after every 5" loading="lazy"></div>
+      <div class="wm-copy">
+        <h2>Find any wire</h2>
+        <p>The Wire List has every wire on the layout in one place.</p>
+        <ul>
+          <li>Search by name, notes, color or pin number.</li>
+          <li>Show only the ones you haven't checked, or can't identify.</li>
+          <li>Click or tap a line to open the diagram at that wire.</li>
+          <li>Print what's showing, with a box to tick by hand and a line after every 5 wires, so you don't lose your place.</li>
+          <li>Starting from scratch? Print a blank list, with every pin and room to write.</li>
+        </ul>
+      </div>
+    </section>
+    <section class="wm-row">
+      <div><div class="wm-art"><svg viewBox="0 0 800 500" role="img" aria-label="Drawing of a printed label folded around a wire, showing pin 34 and the name Coop Siding">
+        <path d="M0 250 H250" stroke="#000" stroke-width="26"/><path d="M0 250 H250" stroke="#FFD60A" stroke-width="20"/>
+        <path d="M330 250 H800" stroke="#000" stroke-width="26"/><path d="M330 250 H800" stroke="#FFD60A" stroke-width="20"/>
+        <rect x="246" y="222" width="88" height="56" rx="6" fill="#fff" stroke="#000" stroke-width="2"/>
+        <path d="M246 278 V420 H746 V278 Z" fill="#fff" stroke="#000" stroke-width="2"/>
+        <g font-family="Helvetica Neue, Helvetica, Arial, sans-serif" fill="#000"><text x="272" y="362" font-size="74" font-weight="700">34</text><text x="384" y="358" font-size="52" font-weight="700">Coop Siding</text><text x="274" y="402" font-size="26">Texas Shelf Layout Sensors</text></g>
+        <text x="400" y="120" text-anchor="middle" font-family="-apple-system, Helvetica, Arial, sans-serif" font-size="34" font-weight="700" fill="#fff">The same on both sides</text>
+      </svg></div></div>
+      <div class="wm-copy">
+        <h2>Label the wires themselves</h2>
+        <p>Print labels that wrap around the wire and fold into a flag, on Mr-Label cable label sheets (30 to a sheet).</p>
+        <ul>
+          <li>Choose what they say: pin, name, Arduino, wire color and more.</li>
+          <li>Use your own wording for any wire.</li>
+          <li>Print up to 9 for each wire.</li>
+          <li>See the sheet before you print, and start partway through one you've already used.</li>
+          <li>A Fit Check on plain paper helps you line it up first.</li>
+        </ul>
+      </div>
+    </section>
+    <section class="wm-row">
+      <div><img class="wm-shot" src="images/print-image.jpg" width="1600" height="1000" alt="The Print Image screen, with the size in inches and a preview" loading="lazy"></div>
+      <div class="wm-copy">
+        <h2>Put the diagram on the wall</h2>
+        <p>Type the width and height in inches, print the diagram at exactly that size, cut it out, and put it up next to the Arduino. If a size is too small to read, the app tells you.</p>
+        <p>Your iPad can print it too. No wireless printer? Save the diagram, the wire list or the labels as a PDF, and print it from a computer.</p>
+      </div>
+    </section>
+    <section class="wm-row">
+      <div><img class="wm-shot" src="images/arduinos.jpg" width="1600" height="1000" alt="The list of Arduinos, with how many wires each has and how many are checked" loading="lazy"></div>
+      <div class="wm-copy">
+        <h2>As many Arduinos as you have</h2>
+        <p>Name each one, say where it is, and see its progress at a glance. It knows the pins of the Mega, Due, Uno, Leonardo, Nano and Micro, plus the ESP32 and DCC-EX's EX-CSB1. For any other board, type in its pin numbers, such as 1-16, and it counts them for you.</p>
+      </div>
+    </section>
+    <section class="wm-row">
+      <div><div class="wm-art"><svg viewBox="0 0 800 500" role="img" aria-label="Drawing of a 16-pin expander on the diagram, pins 164 to 179, with boxes in the colors of the wires" font-family="-apple-system, Helvetica, Arial, sans-serif"><rect x="340" y="40" width="120" height="420" fill="#0f2419"/><text x="400" y="74" text-anchor="middle" fill="#fff" font-size="22" font-weight="700">Expander</text><text x="366" y="119" text-anchor="middle" fill="#fff" font-size="21" font-weight="700">164</text><rect x="290" y="107" width="50" height="8" fill="#FFD60A" stroke="#000"/><rect x="40" y="92" width="250" height="38" rx="6" fill="#FFD60A" stroke="#000" stroke-width="2"/><text x="52" y="118" fill="#000" font-size="20" font-weight="700">Yard Lead</text><text x="434" y="119" text-anchor="middle" fill="#fff" font-size="21" font-weight="700">172</text><rect x="460" y="107" width="50" height="8" fill="#1F9D45" stroke="#000"/><rect x="510" y="92" width="250" height="38" rx="6" fill="#1F9D45" stroke="#000" stroke-width="2"/><text x="522" y="118" fill="#fff" font-size="20" font-weight="700">Roundhouse</text><text x="366" y="164" text-anchor="middle" fill="#fff" font-size="21" font-weight="700">165</text><rect x="290" y="152" width="50" height="8" fill="#FFD60A" stroke="#000"/><rect x="40" y="137" width="250" height="38" rx="6" fill="#FFD60A" stroke="#000" stroke-width="2"/><text x="52" y="163" fill="#000" font-size="20" font-weight="700">Yard Track 1</text><text x="434" y="164" text-anchor="middle" fill="#fff" font-size="21" font-weight="700">173</text><rect x="460" y="152" width="50" height="8" fill="#1F9D45" stroke="#000"/><rect x="510" y="137" width="250" height="38" rx="6" fill="#1F9D45" stroke="#000" stroke-width="2"/><text x="522" y="163" fill="#fff" font-size="20" font-weight="700">Turntable</text><text x="366" y="209" text-anchor="middle" fill="#fff" font-size="21" font-weight="700">166</text><rect x="290" y="197" width="50" height="8" fill="#1C5FD0" stroke="#000"/><rect x="40" y="182" width="250" height="38" rx="6" fill="#1C5FD0" stroke="#000" stroke-width="2"/><text x="52" y="208" fill="#fff" font-size="20" font-weight="700">Yard Track 2</text><text x="434" y="209" text-anchor="middle" fill="#fff" font-size="21" font-weight="700">174</text><rect x="460" y="197" width="50" height="8" fill="#F57F17" stroke="#000"/><rect x="510" y="182" width="250" height="38" rx="6" fill="#F57F17" stroke="#000" stroke-width="2"/><text x="522" y="208" fill="#000" font-size="20" font-weight="700">Engine Shed</text><text x="366" y="254" text-anchor="middle" fill="#fff" font-size="21" font-weight="700">167</text><rect x="290" y="242" width="50" height="8" fill="#1C5FD0" stroke="#000"/><rect x="40" y="227" width="250" height="38" rx="6" fill="#1C5FD0" stroke="#000" stroke-width="2"/><text x="52" y="253" fill="#fff" font-size="20" font-weight="700">Yard Track 3</text><text x="434" y="254" text-anchor="middle" fill="#fff" font-size="21" font-weight="700">175</text><rect x="460" y="242" width="50" height="8" fill="#F57F17" stroke="#000"/><rect x="510" y="227" width="250" height="38" rx="6" fill="#F57F17" stroke="#000" stroke-width="2"/><text x="522" y="253" fill="#000" font-size="20" font-weight="700">Coal Tower</text><text x="366" y="299" text-anchor="middle" fill="#fff" font-size="21" font-weight="700">168</text><rect x="290" y="287" width="50" height="8" fill="#D3222A" stroke="#000"/><rect x="40" y="272" width="250" height="38" rx="6" fill="#D3222A" stroke="#000" stroke-width="2"/><text x="52" y="298" fill="#fff" font-size="20" font-weight="700">Crossing East</text><text x="434" y="299" text-anchor="middle" fill="#fff" font-size="21" font-weight="700">176</text><rect x="460" y="287" width="50" height="8" fill="#fff" stroke="#000"/><rect x="510" y="272" width="250" height="38" rx="6" fill="#fff" stroke="#000" stroke-width="2"/><text x="522" y="298" fill="#000" font-size="20" font-weight="700">Water Tank</text><text x="366" y="344" text-anchor="middle" fill="#fff" font-size="21" font-weight="700">169</text><rect x="290" y="332" width="50" height="8" fill="#D3222A" stroke="#000"/><rect x="40" y="317" width="250" height="38" rx="6" fill="#D3222A" stroke="#000" stroke-width="2"/><text x="52" y="343" fill="#fff" font-size="20" font-weight="700">Crossing West</text><text x="434" y="344" text-anchor="middle" fill="#fff" font-size="21" font-weight="700">177</text><rect x="510" y="317" width="250" height="38" rx="6" fill="#fff" stroke="#999"/><text x="522" y="343" fill="#000" font-size="20">Not used</text><text x="366" y="389" text-anchor="middle" fill="#fff" font-size="21" font-weight="700">170</text><rect x="290" y="377" width="50" height="8" fill="#fff" stroke="#000"/><rect x="40" y="362" width="250" height="38" rx="6" fill="#fff" stroke="#000" stroke-width="2" stroke-dasharray="7 5"/><text x="52" y="388" fill="#000" font-size="20" font-weight="700">Unknown</text><text x="434" y="389" text-anchor="middle" fill="#fff" font-size="21" font-weight="700">178</text><rect x="510" y="362" width="250" height="38" rx="6" fill="#fff" stroke="#999"/><text x="522" y="388" fill="#000" font-size="20">Not used</text><text x="366" y="434" text-anchor="middle" fill="#fff" font-size="21" font-weight="700">171</text><rect x="40" y="407" width="250" height="38" rx="6" fill="#fff" stroke="#999"/><text x="52" y="433" fill="#000" font-size="20">Not used</text><text x="434" y="434" text-anchor="middle" fill="#fff" font-size="21" font-weight="700">179</text><rect x="510" y="407" width="250" height="38" rx="6" fill="#fff" stroke="#999"/><text x="522" y="433" fill="#000" font-size="20">Not used</text></svg></div></div>
+      <div class="wm-copy">
+        <h2>Room for more pins</h2>
+        <p>Run out of pins? Add the pin expanders and servo boards plugged into your Arduino. Each gets its own page on the diagram, and its pins are in the Wire List and on the labels like any others.</p>
+        <ul>
+          <li>Pin expanders with 16 pins (MCP23017, PCA9555, TCA9555 or PCF8575) or 8 pins (MCP23008, PCF8574, PCA9554 or TCA9554).</li>
+          <li>Servo boards for 16 servos: PCA9685.</li>
+          <li>A second Mega, or an Uno or Nano, running DCC-EX's EX-IOExpander. Each pin shows JMRI's number and the one printed on the board, such as 818 (22).</li>
+          <li>On paper, each board gets its own page to hang up beside it.</li>
+          <li>If JMRI uses the usual DCC-EX pin numbers, the app adds the expander or servo board for you the first time you read it.</li>
+        </ul>
+      </div>
+    </section>
+    <section class="wm-row">
+      <div><img class="wm-shot" src="images/motor-shield.jpg" width="1600" height="1000" alt="The side pins of a Mega, with the pins a motor shield uses marked" loading="lazy"></div>
+      <div class="wm-copy">
+        <h2>Know which pins are taken</h2>
+        <p>Using a motor shield? Tick one box, and the pins the standard Arduino shield uses are marked, so you won't wire anything to them.</p>
+      </div>
+    </section>
+    <section class="wm-row">
+      <div><img class="wm-shot" src="images/help.jpg" width="1600" height="1000" alt="The built-in Help window" loading="lazy"></div>
+      <div class="wm-copy">
+        <h2>Backups, and help when you need it</h2>
+        <p>Back up everything to one file and put it back whenever you like, on this device or a new one. A backup from your Mac works on your iPad, and the other way around. Each backup has its date and time in its name, and a new one doesn't replace an old one, so you can go back to any of them.</p>
+        <p>Help is built in, opens to the screen you're on, and works without the internet. Have a question or an idea? Contact support from inside the app. I read every message.</p>
+      </div>
+    </section>
+  </div>
+
+  <footer class="site-footer">
+    <div class="footer-bottom">
+      &copy; 2026 Evans &amp; Associates PHR, LLC. All rights reserved.<br>
+      Model Railroad Wire Map is an independent app. It is not made or endorsed by JMRI, Arduino or DCC-EX. Those names belong to their owners.
+    </div>
+    <script src="../mrr-contact.js?v=20261127" defer></script>
+  </footer>
+
+</body>
+</html>
