@@ -40,11 +40,11 @@
       try { var fweV = window.fweVisitorId(); if (fweV) { fweCfg.visitor_id = fweV; gtag('set', { visitor_id: fweV }); } } catch (e) {}
     }
     gtag('config', 'G-18QZHJX2EM', fweCfg);
-    // App Store button taps -> 'app_store_click' (Builder Web Stats, 2026-10-31).
+    // Store button taps (Builder Web Stats): Apple -> 'app_store_click' (2026-10-31), Windows -> 'ms_store_click' (2027-01-02).
     document.addEventListener('click', function (e) {
-      var a = e.target.closest && e.target.closest('a[href*="apps.apple.com"]');
+      var a = e.target.closest && e.target.closest('a[href*="apps.apple.com"], a[href*="apps.microsoft.com"]');
       if (!a || typeof gtag !== 'function') return;
-      try { gtag('event', 'app_store_click', { link_url: a.href, link_domain: 'apps.apple.com', transport_type: 'beacon' }); } catch (err) {}
+      try { gtag('event', a.hostname === 'apps.microsoft.com' ? 'ms_store_click' : 'app_store_click', { link_url: a.href, link_domain: a.hostname, transport_type: 'beacon' }); } catch (err) {}
     }, true);
   </script>
   <link rel="stylesheet" href="../mrr.css?v=20261225">
